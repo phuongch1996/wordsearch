@@ -89,8 +89,8 @@ namespace WordPuzzle
 
         private void RefreshBoosterLabels()
         {
-            SetBoosterLabel(hintButton, TrailIcon.Hint, L("Hint", "Gợi ý"), HintPrice, !profile.freeHintUsed);
-            SetBoosterLabel(burstButton, TrailIcon.Burst, L("Burst hint", "Gợi ý x3"), BurstPrice, !profile.freeBurstUsed);
+            SetBoosterLabel(hintButton, TrailIcon.Hint, L("Hint", "Gợi ý"), HintPrice, HintUses);
+            SetBoosterLabel(burstButton, TrailIcon.Burst, L("Burst hint", "Gợi ý x3"), BurstPrice, profile.freeBurstUsed ? 0 : 1);
             windButton.SetIcon(progress.wind ? TrailIcon.Check : TrailIcon.Wind);
             if (progress.wind)
             {
@@ -98,14 +98,16 @@ namespace WordPuzzle
                 windButton.tooltip = L("Wind used", "Đã dùng Gió");
             }
             else
-                SetBoosterLabel(windButton, TrailIcon.Wind, L("Wind", "Gió"), WindPrice, !profile.freeWindUsed);
+                SetBoosterLabel(windButton, TrailIcon.Wind, L("Wind", "Gió"), WindPrice, profile.freeWindUsed ? 0 : 1);
         }
 
-        private void SetBoosterLabel(TrailIconButton button, TrailIcon symbol, string name, int price, bool free)
+        private int HintUses => (profile.freeHintUsed ? 0 : 1) + profile.purchasedHints;
+
+        private void SetBoosterLabel(TrailIconButton button, TrailIcon symbol, string name, int price, int uses)
         {
             bool trial = guidedControl == symbol;
-            button.SetValue(trial ? L("FREE", "THỬ") : free ? "1" : price.ToString(), !trial && !free);
-            string detail = trial ? L("Free trial", "Thử miễn phí") : free ? L("1 left", "còn 1 lượt")
+            button.SetValue(trial ? L("FREE", "THỬ") : uses > 0 ? uses.ToString() : price.ToString(), !trial && uses == 0);
+            string detail = trial ? L("Free trial", "Thử miễn phí") : uses > 0 ? L($"{uses} left", $"còn {uses} lượt")
                 : L($"{price} coins", $"{price} xu");
             button.tooltip = $"{name} · {detail}";
         }

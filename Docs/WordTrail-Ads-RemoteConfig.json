@@ -19,7 +19,7 @@
         },
         "ads_banner_id_admob": {
           "defaultValue": {
-            "value": "ca-app-pub-3940256099942544/9214589741"
+            "value": "ca-app-pub-2266966365312947/7875040020"
           },
           "description": "AdMob ad unit ID cho banner.",
           "valueType": "STRING"
@@ -33,7 +33,7 @@
         },
         "ads_reward_id_admob": {
           "defaultValue": {
-            "value": "ca-app-pub-3940256099942544/5224354917"
+            "value": "ca-app-pub-2266966365312947/8613406626"
           },
           "description": "AdMob ad unit ID cho quảng cáo thưởng.",
           "valueType": "STRING"
@@ -75,7 +75,7 @@
         },
         "ads_aoa_id_admob": {
           "defaultValue": {
-            "value": "ca-app-pub-3940256099942544/9257395921"
+            "value": "ca-app-pub-2266966365312947/1856426585"
           },
           "description": "AdMob ad unit ID cho App Open.",
           "valueType": "STRING"
@@ -131,14 +131,14 @@
         },
         "ads_inter_id_admob": {
           "defaultValue": {
-            "value": "ca-app-pub-3940256099942544/1033173712"
+            "value": "ca-app-pub-2266966365312947/6841463870"
           },
           "description": "AdMob ad unit ID cho interstitial sau khi thắng màn.",
           "valueType": "STRING"
         },
         "ads_inter_ad_break_id_admob": {
           "defaultValue": {
-            "value": "ca-app-pub-3940256099942544/1033173712"
+            "value": "ca-app-pub-2266966365312947/6841463870"
           },
           "description": "AdMob ad unit ID cho interstitial theo thời gian.",
           "valueType": "STRING"
@@ -152,7 +152,7 @@
         },
         "ads_mrec_id": {
           "defaultValue": {
-            "value": "ca-app-pub-3940256099942544/6300978111"
+            "value": "ca-app-pub-2266966365312947/3177535123"
           },
           "description": "AdMob ad unit ID cho banner MREC.",
           "valueType": "STRING"
@@ -166,7 +166,7 @@
         },
         "ads_native_id": {
           "defaultValue": {
-            "value": "ca-app-pub-3940256099942544/2247696110"
+            "useInAppDefault": true
           },
           "description": "AdMob ad unit ID cho Native Overlay.",
           "valueType": "STRING"
@@ -194,7 +194,7 @@
         },
         "ads_collapse_id": {
           "defaultValue": {
-            "value": "ca-app-pub-3940256099942544/2014213617"
+            "value": "ca-app-pub-2266966365312947/5528382208"
           },
           "description": "AdMob ad unit ID cho banner thu gọn.",
           "valueType": "STRING"

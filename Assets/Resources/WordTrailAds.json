@@ -19,5 +19,12 @@
   "ads_native_show": false,
   "ads_collapse_show": false,
   "ads_collapse_duration": 60,
-  "ads_collapse_start_level": 1
+  "ads_collapse_start_level": 1,
+  "ads_aoa_id_admob": "ca-app-pub-2266966365312947/1856426585",
+  "ads_banner_id_admob": "ca-app-pub-2266966365312947/7875040020",
+  "ads_collapse_id": "ca-app-pub-2266966365312947/5528382208",
+  "ads_inter_id_admob": "ca-app-pub-2266966365312947/6841463870",
+  "ads_inter_ad_break_id_admob": "ca-app-pub-2266966365312947/6841463870",
+  "ads_reward_id_admob": "ca-app-pub-2266966365312947/8613406626",
+  "ads_mrec_id": "ca-app-pub-2266966365312947/3177535123"
 }

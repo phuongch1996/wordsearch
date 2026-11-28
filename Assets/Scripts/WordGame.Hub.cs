@@ -420,6 +420,9 @@ namespace WordPuzzle
                 string replay = L("Replay", "Chơi lại");
                 IconButton(body, "secondary", TrailIcon.Restart, replay, ConfirmRestart, replay);
             }
+#if !UNITY_EDITOR && (UNITY_IOS || (UNITY_ANDROID && DEVELOPMENT_BUILD))
+            if (tab == 0) AddRestorePurchasesButton(body);
+#endif
 #if UNITY_EDITOR || DEVELOPMENT_BUILD
             if (tab.HasValue) AddTestSettings(body, tab.Value);
 #endif
@@ -557,11 +560,15 @@ namespace WordPuzzle
             }, rewardLabel);
             reward.SetEnabled(!claimed);
 
-            string availability = L("Coming soon", "Sắp mở");
             var noAds = ShopCard(body, TrailIcon.NoAds, L("No Ads + 3 Hints", "Không quảng cáo + 3 gợi ý"));
-            Text(noAds, "shop-availability", profile.noAds ? L("Active", "Đã kích hoạt") : availability);
             var gold = ShopCard(body, TrailIcon.Coins, L("1,000 Gold", "1.000 xu"));
+#if !UNITY_EDITOR && (UNITY_ANDROID || UNITY_IOS)
+            AddShopPurchases(body, noAds, gold);
+#else
+            string availability = L("Available on mobile", "Có trên thiết bị di động");
+            Text(noAds, "shop-availability", profile.noAds ? L("Active", "Đã kích hoạt") : availability);
             Text(gold, "shop-availability", availability);
+#endif
 #if UNITY_ANDROID && !UNITY_EDITOR
             AddShopAds(body, balanceValue);
 #endif

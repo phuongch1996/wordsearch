@@ -12,6 +12,28 @@ namespace WordPuzzle
     {
         internal bool RewardsEnabled { get; private set; }
         internal bool IsShowingFullScreen { get; private set; }
+        internal bool StorePurchaseInProgress { get; set; }
+
+        internal void FinishStorePurchase()
+        {
+            StorePurchaseInProgress = false;
+#if UNITY_ANDROID && !UNITY_EDITOR
+            ignoreResumeUntil = Now + 2f;
+#endif
+        }
+        internal void EntitlementChanged()
+        {
+#if UNITY_ANDROID && !UNITY_EDITOR
+            if (config == null) return;
+            if (noAds())
+            {
+                DestroyBanner();
+                DestroyShopAd();
+                StopLoading();
+            }
+            RefreshInventory();
+#endif
+        }
         internal bool PrivacyOptionsRequired
         {
             get
@@ -213,7 +235,7 @@ namespace WordPuzzle
         {
             bool wasPaused = paused;
             paused = isPaused;
-            if (isPaused || !wasPaused || config == null || Now < ignoreResumeUntil) return;
+            if (isPaused || !wasPaused || config == null || StorePurchaseInProgress || Now < ignoreResumeUntil) return;
             TryOpen(resume: true);
         }
 

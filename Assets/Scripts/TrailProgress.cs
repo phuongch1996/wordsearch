@@ -66,6 +66,9 @@ namespace WordPuzzle
         public bool music = true;
         public bool sounds = true;
         public bool noAds;
+        public bool noAdsHintsGranted;
+        public int purchasedHints;
+        public List<string> creditedCoinOrders = new();
         public bool vietnamese;
         public bool frame;
         public int medals;

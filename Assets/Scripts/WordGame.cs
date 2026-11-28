@@ -126,6 +126,9 @@ namespace WordPuzzle
             loading.RemoveFromHierarchy();
             screenContent.SetEnabled(true);
             trailAds.FinishStartup();
+#if !UNITY_EDITOR && (UNITY_ANDROID || UNITY_IOS)
+            LoadPurchases(false);
+#endif
         }
 
         private int ChooseLoadingRegion()
@@ -541,7 +544,7 @@ namespace WordPuzzle
             if (mask == 0 || Complete) return;
             TrailIcon booster = burst ? TrailIcon.Burst : TrailIcon.Hint;
             bool trial = guidedControl == booster;
-            bool free = burst ? !profile.freeBurstUsed : !profile.freeHintUsed;
+            bool free = burst ? !profile.freeBurstUsed : HintUses > 0;
             int price = trial || free ? 0 : burst ? BurstPrice : HintPrice;
             if (!withAd && profile.coins < price)
             {
@@ -559,7 +562,8 @@ namespace WordPuzzle
             {
                 if (trial) FinishBoosterTrial(booster);
                 else if (burst) profile.freeBurstUsed = true;
-                else profile.freeHintUsed = true;
+                else if (!profile.freeHintUsed) profile.freeHintUsed = true;
+                else if (profile.purchasedHints > 0) profile.purchasedHints--;
                 profile.coins -= price;
             }
             RefreshBoard();
