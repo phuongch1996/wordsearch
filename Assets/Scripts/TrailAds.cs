@@ -1,7 +1,13 @@
 using System;
+using System.Collections;
 using UnityEngine;
+#if UNITY_IOS && !UNITY_EDITOR
+using System.Runtime.InteropServices;
+#endif
 #if UNITY_ANDROID && !UNITY_EDITOR
 using GoogleMobileAds.Api;
+#endif
+#if (UNITY_ANDROID || UNITY_IOS) && !UNITY_EDITOR
 using GoogleMobileAds.Common;
 using GoogleMobileAds.Ump.Api;
 #endif
@@ -38,7 +44,7 @@ namespace WordPuzzle
         {
             get
             {
-#if UNITY_ANDROID && !UNITY_EDITOR
+#if (UNITY_ANDROID || UNITY_IOS) && !UNITY_EDITOR
                 return ConsentInformation.PrivacyOptionsRequirementStatus == PrivacyOptionsRequirementStatus.Required;
 #else
                 return false;
@@ -46,20 +52,72 @@ namespace WordPuzzle
             }
         }
 
+        internal IEnumerator CheckStartupPrivacy()
+        {
+#if (UNITY_ANDROID || UNITY_IOS) && !UNITY_EDITOR
+            MobileAdsEventExecutor.Initialize();
+            if (Application.internetReachability != NetworkReachability.NotReachable)
+            {
+                bool updated = false;
+                FormError updateError = null;
+                ConsentInformation.Update(new ConsentRequestParameters(), error => OnMain(() =>
+                {
+                    updateError = error;
+                    updated = true;
+                }));
+
+                float updateDeadline = Time.realtimeSinceStartup + 8f;
+                while (!updated && Time.realtimeSinceStartup < updateDeadline)
+                    yield return null;
+
+                if (!updated || updateError != null)
+                    Debug.LogWarning("AdMob consent update: " + (updateError?.Message ?? "Timed out."));
+                else
+                {
+                    bool formFinished = false;
+                    ConsentForm.LoadAndShowConsentFormIfRequired(error => OnMain(() =>
+                    {
+                        if (error != null) Debug.LogWarning("AdMob consent form: " + error.Message);
+#if UNITY_ANDROID
+                        consentFlowSucceeded = error == null;
+#endif
+                        formFinished = true;
+                    }));
+                    // A visible consent form must remain open until the player responds.
+                    while (!formFinished) yield return null;
+                }
+            }
+#endif
+#if UNITY_IOS && !UNITY_EDITOR
+            while (TrailTrackingCheckAuthorization() == 0)
+                yield return null;
+#endif
+            yield break;
+        }
+
+#if UNITY_IOS && !UNITY_EDITOR
+        [DllImport("__Internal")]
+        private static extern int TrailTrackingCheckAuthorization();
+#endif
+
+#if (UNITY_ANDROID || UNITY_IOS) && !UNITY_EDITOR
+        private bool privacyOptionsShowing;
+        private void OnMain(Action action) => MobileAdsEventExecutor.ExecuteInUpdate(() => { if (this) action(); });
+#endif
+
         internal void Begin(Func<int> currentLevel, Func<bool> hasNoAds, Action<bool> showLoading, bool allowColdOpen)
         {
 #if UNITY_ANDROID && !UNITY_EDITOR
             level = currentLevel;
             noAds = hasNoAds;
             loading = showLoading;
-            MobileAdsEventExecutor.Initialize();
             config = TrailAdConfig.Load();
             started = Now;
             nextCollapse = started + Mathf.Max(1, config.ads_collapse_duration);
             launches = PlayerPrefs.GetInt("wordtrail.ad-launches") + 1;
             PlayerPrefs.SetInt("wordtrail.ad-launches", launches);
             PlayerPrefs.Save();
-            startingSession = allowColdOpen;
+            startingSession = allowColdOpen && consentFlowSucceeded && ConsentInformation.CanRequestAds();
             ApplyConfig();
             StartConnection();
             startingSession = false;
@@ -68,11 +126,28 @@ namespace WordPuzzle
 
         internal void ShowPrivacyOptions()
         {
-#if UNITY_ANDROID && !UNITY_EDITOR
+#if (UNITY_ANDROID || UNITY_IOS) && !UNITY_EDITOR
+            if (privacyOptionsShowing || !PrivacyOptionsRequired) return;
+            privacyOptionsShowing = true;
+#if UNITY_ANDROID
+            HideOverlays();
+#endif
             ConsentForm.ShowPrivacyOptionsForm(error => OnMain(() =>
             {
+                privacyOptionsShowing = false;
                 if (error != null) Debug.LogWarning("AdMob privacy: " + error.Message);
-                EnsureSdk();
+#if UNITY_ANDROID
+                ignoreResumeUntil = Now + 2f;
+                if (error == null)
+                {
+                    consentFlowSucceeded = true;
+                    configVersion++;
+                    ClearInventory();
+                    retryOpen = retryInter = retryBreak = retryReward = retryBanner = 0;
+                }
+                StartConnection();
+                RefreshInventory();
+#endif
             }));
 #endif
         }
@@ -139,7 +214,7 @@ namespace WordPuzzle
         private Func<bool> noAds;
         private Action<bool> loading;
         private string appliedConfig;
-        private bool consentRequested, remoteStarted, sdkStarting, sdkReady, paused, startingSession, startupComplete;
+        private bool consentFlowSucceeded, remoteStarted, sdkStarting, sdkReady, paused, startingSession, startupComplete;
         private bool fullScreen => IsShowingFullScreen;
         private int launches, configVersion;
         private float started, nextUpdate, coldDeadline, nextOpen, ignoreResumeUntil;
@@ -151,7 +226,8 @@ namespace WordPuzzle
 
         private static float Now => Time.realtimeSinceStartup;
         private bool Online => Application.internetReachability != NetworkReachability.NotReachable;
-        private bool CanRequest => sdkReady && Online && ConsentInformation.CanRequestAds();
+        private bool CanRequest => sdkReady && Online && !privacyOptionsShowing &&
+            consentFlowSucceeded && ConsentInformation.CanRequestAds();
         private bool AutoAds => CanRequest && !noAds();
 
         private void StartConnection()
@@ -162,34 +238,12 @@ namespace WordPuzzle
                 remoteStarted = true;
                 StartCoroutine(config.Fetch(ApplyConfig));
             }
-            RequestConsent();
-        }
-
-        private void RequestConsent()
-        {
-            if (consentRequested || !Online) return;
-            consentRequested = true;
-            ConsentInformation.Update(new ConsentRequestParameters(), error => OnMain(() =>
-            {
-                if (error != null)
-                {
-                    Debug.LogWarning("AdMob consent: " + error.Message);
-                    EnsureSdk();
-                    StopLoading();
-                    return;
-                }
-                ConsentForm.LoadAndShowConsentFormIfRequired(formError => OnMain(() =>
-                {
-                    if (formError != null) Debug.LogWarning("AdMob consent form: " + formError.Message);
-                    EnsureSdk();
-                    if (!ConsentInformation.CanRequestAds()) StopLoading();
-                }));
-            }));
+            EnsureSdk();
         }
 
         private void EnsureSdk()
         {
-            if (sdkStarting || !ConsentInformation.CanRequestAds()) return;
+            if (sdkStarting || !consentFlowSucceeded || !ConsentInformation.CanRequestAds()) return;
             sdkStarting = true;
             MobileAds.Initialize(_ => OnMain(() =>
             {
@@ -198,8 +252,6 @@ namespace WordPuzzle
                 RefreshInventory();
             }));
         }
-
-        private void OnMain(Action action) => MobileAdsEventExecutor.ExecuteInUpdate(() => { if (this) action(); });
 
         private void ApplyConfig()
         {
@@ -287,7 +339,7 @@ namespace WordPuzzle
 
         private void RefreshInventory()
         {
-            if (config == null || paused || fullScreen) return;
+            if (config == null || paused || fullScreen || privacyOptionsShowing) return;
             SyncBanner();
             SyncShopAd();
             if (!CanRequest) return;

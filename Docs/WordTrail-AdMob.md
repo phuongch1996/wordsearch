@@ -18,3 +18,10 @@ Firebase Unity SDK 14.2.0 dùng `Assets/google-services.json` của app `com.vik
 Trong Firebase Console, mở **Remote Config → Parameters → ⋮ → Publish from a file** và chọn template JSON. Kiểm tra kết quả xác thực trước khi bấm **Publish**. Nếu dự án đã có tham số khác, tải template đang dùng và thêm nhóm **Word Trail AdMob** vào file đó trước khi publish. Firebase thay toàn bộ template khi publish từ file. [Tài liệu Firebase](https://firebase.google.com/docs/remote-config/templates/client#publish_the_remote_config_template)
 
 `ads_inter_ad_break_show` và `ads_reward_show` là công tắc riêng cho ad break và rewarded. Gói No Ads trong Shop dùng Google Play Billing và tắt các vị trí quảng cáo tự động. [Cấu hình sản phẩm](WordSearch-IAP.md)
+
+## GDPR và ATT khi mở game
+
+- Android và iOS kiểm tra consent qua Google UMP trên màn loading. Game hiện biểu mẫu khi UMP yêu cầu, rồi mới mở Level 1 hoặc Home. Trong AdMob, publish thông báo **European regulations** cho từng App ID tại **Privacy & messaging**. Khi UMP yêu cầu, mục **Privacy options** trong Settings cho phép cập nhật lựa chọn.
+- iOS kiểm tra ATT sau UMP và hiển thị hộp thoại hệ thống nếu quyền tracking chưa được xác định. Trường **User Tracking Usage Description** trong Google Mobile Ads Settings được ghi vào Info.plist lúc export.
+- **Assets → Google Mobile Ads → Settings** có App ID riêng cho Android và iOS. UMP dùng App ID của từng nền tảng để tải thông báo đã publish. Các vị trí quảng cáo hiện chạy trên Android.
+- Khi mất mạng hoặc bước kiểm tra consent trả lỗi, game vẫn vào được. Android chỉ khởi tạo AdMob sau khi UMP hoàn tất biểu mẫu và cho phép gửi yêu cầu quảng cáo.

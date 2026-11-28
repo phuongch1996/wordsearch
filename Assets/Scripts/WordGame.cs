@@ -45,7 +45,7 @@ namespace WordPuzzle
         private string saveKey = TrailProfile.Key;
         private TrailAudio trailAudio;
         private TrailAds trailAds;
-        private bool waitingForAppOpen;
+        private bool waitingForAppOpen, startupScreenReady;
 
         private static int Today => TrailContent.DateId(DateTime.Today);
         private bool Complete => progress != null && progress.finished;
@@ -109,9 +109,14 @@ namespace WordPuzzle
             trailAudio = gameObject.AddComponent<TrailAudio>();
             trailAudio.Configure(profile.music, profile.sounds);
             trailAds = gameObject.AddComponent<TrailAds>();
+            progress = 45f;
+            fill.style.width = Length.Percent(progress);
+            yield return trailAds.CheckStartupPrivacy();
+
             CreateNavigation();
             if (firstLaunch) StartRun(TrailMode.Campaign);
             else ShowHome();
+            startupScreenReady = true;
             trailAds.Begin(() => profile.campaign.level + 1, () => profile.noAds,
                 waiting => waitingForAppOpen = waiting, allowColdOpen: !firstLaunch);
 
@@ -155,12 +160,12 @@ namespace WordPuzzle
 
         private void OnApplicationPause(bool pause)
         {
-            if (pause && profile != null) Save();
+            if (pause && startupScreenReady) Save();
         }
 
         private void OnApplicationQuit()
         {
-            if (profile != null) Save();
+            if (startupScreenReady) Save();
         }
 
         private static T Add<T>(VisualElement parent, string className) where T : VisualElement, new()
