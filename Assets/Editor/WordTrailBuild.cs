@@ -43,7 +43,7 @@ public static class WordTrailBuild
 
         EditorBuildSettings.scenes = new[] { new EditorBuildSettingsScene(ScenePath, true) };
         PlayerSettings.companyName = "Word Trail Studio";
-        PlayerSettings.productName = "Word Trail";
+        PlayerSettings.productName = "Word Search";
         PlayerSettings.bundleVersion = "1.0.0";
         PlayerSettings.defaultInterfaceOrientation = UIOrientation.Portrait;
         PlayerSettings.defaultScreenWidth = 540;
