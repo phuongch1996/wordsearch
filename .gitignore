@@ -1,0 +1,14 @@
+/Library/
+/Temp/
+/.utmp/
+/Logs/
+/Obj/
+/UserSettings/
+/Builds/
+/keystore/
+/.vs/
+*.csproj
+*.sln
+*.slnx
+/UnityAndroid.log
+/UnityWindows.log

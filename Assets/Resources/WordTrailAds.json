@@ -1,0 +1,23 @@
+{
+  "testAds": false,
+  "ads_banner_show": true,
+  "ads_banner_admob_type": 2,
+  "ads_reward_show": true,
+  "ads_aoa_show": false,
+  "ads_aoa_resume_game_show": false,
+  "ads_aoa_open_count": 1,
+  "ads_aoa_start_level": 1,
+  "ads_aoa_duration": 10,
+  "ads_inter_shown_on_level_end": false,
+  "ads_inter_ad_break_show": false,
+  "ads_inter_start_level": 1,
+  "ads_inter_level_range": 1,
+  "ads_inter_first_show": 60,
+  "ads_inter_duration": 60,
+  "ads_inter_ad_break_time": 60,
+  "ads_mrec_show": false,
+  "ads_native_show": false,
+  "ads_collapse_show": false,
+  "ads_collapse_duration": 60,
+  "ads_collapse_start_level": 1
+}

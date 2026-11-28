@@ -1,0 +1,205 @@
+{
+  "parameterGroups": {
+    "Word Trail AdMob": {
+      "description": "Cấu hình quảng cáo AdMob của Word Trail Android.",
+      "parameters": {
+        "ads_banner_show": {
+          "defaultValue": {
+            "value": "true"
+          },
+          "description": "Bật banner ở đáy màn hình.",
+          "valueType": "BOOLEAN"
+        },
+        "ads_banner_admob_type": {
+          "defaultValue": {
+            "value": "2"
+          },
+          "description": "1 = banner cố định. 2 = banner thích ứng.",
+          "valueType": "NUMBER"
+        },
+        "ads_banner_id_admob": {
+          "defaultValue": {
+            "value": "ca-app-pub-3940256099942544/9214589741"
+          },
+          "description": "AdMob ad unit ID cho banner.",
+          "valueType": "STRING"
+        },
+        "ads_reward_show": {
+          "defaultValue": {
+            "value": "true"
+          },
+          "description": "Hiện nút xem quảng cáo nhận 25 xu trong Shop.",
+          "valueType": "BOOLEAN"
+        },
+        "ads_reward_id_admob": {
+          "defaultValue": {
+            "value": "ca-app-pub-3940256099942544/5224354917"
+          },
+          "description": "AdMob ad unit ID cho quảng cáo thưởng.",
+          "valueType": "STRING"
+        },
+        "ads_aoa_show": {
+          "defaultValue": {
+            "value": "false"
+          },
+          "description": "Bật App Open khi mở game.",
+          "valueType": "BOOLEAN"
+        },
+        "ads_aoa_resume_game_show": {
+          "defaultValue": {
+            "value": "false"
+          },
+          "description": "Bật App Open khi quay lại game.",
+          "valueType": "BOOLEAN"
+        },
+        "ads_aoa_open_count": {
+          "defaultValue": {
+            "value": "1"
+          },
+          "description": "Số lần mở game tối thiểu trước khi App Open có thể hiện.",
+          "valueType": "NUMBER"
+        },
+        "ads_aoa_start_level": {
+          "defaultValue": {
+            "value": "1"
+          },
+          "description": "Màn chính tối thiểu để bật App Open.",
+          "valueType": "NUMBER"
+        },
+        "ads_aoa_duration": {
+          "defaultValue": {
+            "value": "10"
+          },
+          "description": "Khoảng cách tối thiểu giữa hai App Open, tính bằng giây.",
+          "valueType": "NUMBER"
+        },
+        "ads_aoa_id_admob": {
+          "defaultValue": {
+            "value": "ca-app-pub-3940256099942544/9257395921"
+          },
+          "description": "AdMob ad unit ID cho App Open.",
+          "valueType": "STRING"
+        },
+        "ads_inter_shown_on_level_end": {
+          "defaultValue": {
+            "value": "false"
+          },
+          "description": "Bật interstitial khi rời popup thắng của màn chính.",
+          "valueType": "BOOLEAN"
+        },
+        "ads_inter_ad_break_show": {
+          "defaultValue": {
+            "value": "false"
+          },
+          "description": "Bật interstitial theo thời gian tại điểm chuyển màn chính.",
+          "valueType": "BOOLEAN"
+        },
+        "ads_inter_start_level": {
+          "defaultValue": {
+            "value": "1"
+          },
+          "description": "Màn chính hoàn thành tối thiểu để bật interstitial.",
+          "valueType": "NUMBER"
+        },
+        "ads_inter_level_range": {
+          "defaultValue": {
+            "value": "1"
+          },
+          "description": "Số màn chính giữa các lượt đủ điều kiện hiển thị interstitial.",
+          "valueType": "NUMBER"
+        },
+        "ads_inter_first_show": {
+          "defaultValue": {
+            "value": "60"
+          },
+          "description": "Số giây tối thiểu từ lúc mở game đến interstitial đầu tiên.",
+          "valueType": "NUMBER"
+        },
+        "ads_inter_duration": {
+          "defaultValue": {
+            "value": "60"
+          },
+          "description": "Khoảng cách tối thiểu giữa hai interstitial, tính bằng giây.",
+          "valueType": "NUMBER"
+        },
+        "ads_inter_ad_break_time": {
+          "defaultValue": {
+            "value": "60"
+          },
+          "description": "Khoảng cách tối thiểu để xét ad break, tính bằng giây.",
+          "valueType": "NUMBER"
+        },
+        "ads_inter_id_admob": {
+          "defaultValue": {
+            "value": "ca-app-pub-3940256099942544/1033173712"
+          },
+          "description": "AdMob ad unit ID cho interstitial sau khi thắng màn.",
+          "valueType": "STRING"
+        },
+        "ads_inter_ad_break_id_admob": {
+          "defaultValue": {
+            "value": "ca-app-pub-3940256099942544/1033173712"
+          },
+          "description": "AdMob ad unit ID cho interstitial theo thời gian.",
+          "valueType": "STRING"
+        },
+        "ads_mrec_show": {
+          "defaultValue": {
+            "value": "false"
+          },
+          "description": "Bật quảng cáo MREC trong Shop.",
+          "valueType": "BOOLEAN"
+        },
+        "ads_mrec_id": {
+          "defaultValue": {
+            "value": "ca-app-pub-3940256099942544/6300978111"
+          },
+          "description": "AdMob ad unit ID cho banner MREC.",
+          "valueType": "STRING"
+        },
+        "ads_native_show": {
+          "defaultValue": {
+            "value": "false"
+          },
+          "description": "Bật Native Overlay trong Shop. Khi MREC bật, Native dùng làm dự phòng.",
+          "valueType": "BOOLEAN"
+        },
+        "ads_native_id": {
+          "defaultValue": {
+            "value": "ca-app-pub-3940256099942544/2247696110"
+          },
+          "description": "AdMob ad unit ID cho Native Overlay.",
+          "valueType": "STRING"
+        },
+        "ads_collapse_show": {
+          "defaultValue": {
+            "value": "false"
+          },
+          "description": "Bật banner thu gọn khi chuyển màn hoặc đóng popup.",
+          "valueType": "BOOLEAN"
+        },
+        "ads_collapse_duration": {
+          "defaultValue": {
+            "value": "60"
+          },
+          "description": "Thời gian chờ trước lượt đầu và giữa các lượt banner thu gọn, tính bằng giây.",
+          "valueType": "NUMBER"
+        },
+        "ads_collapse_start_level": {
+          "defaultValue": {
+            "value": "1"
+          },
+          "description": "Màn chính tối thiểu để bật banner thu gọn.",
+          "valueType": "NUMBER"
+        },
+        "ads_collapse_id": {
+          "defaultValue": {
+            "value": "ca-app-pub-3940256099942544/2014213617"
+          },
+          "description": "AdMob ad unit ID cho banner thu gọn.",
+          "valueType": "STRING"
+        }
+      }
+    }
+  }
+}

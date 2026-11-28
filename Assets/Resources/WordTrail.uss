@@ -1,0 +1,1144 @@
+.game-root {
+    flex-grow: 1;
+    justify-content: center;
+    align-items: center;
+    background-color: #e7eddf;
+    color: #25382d;
+    -unity-font-definition: resource("Fonts/BeVietnamPro-Regular");
+    font-size: 17px;
+}
+
+.screen-content, .screen-view {
+    width: 100%;
+    flex: 1 1 0;
+    min-height: 0;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.victory-fireworks { background-color: rgba(20, 40, 27, .12); }
+
+.banner-space {
+    width: 100%;
+    flex-shrink: 0;
+}
+.startup-loading {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    background-color: #244735;
+}
+.startup-loading > .startup-loading-art {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    height: auto;
+    width: auto;
+}
+.startup-loading-wordmark {
+    position: absolute;
+    top: 8%;
+    left: 12px;
+    right: 12px;
+    align-items: center;
+}
+.startup-loading-mark {
+    width: 35px;
+    height: 35px;
+    margin-bottom: 5px;
+    align-items: center;
+    justify-content: center;
+    border-width: 1px;
+    border-color: rgba(233, 244, 212, .82);
+    border-radius: 18px;
+    background-color: rgba(30, 64, 48, .86);
+}
+.startup-loading-title {
+    margin: 0;
+    font-size: 34px;
+    letter-spacing: 2px;
+    color: #fff9e9;
+    -unity-font-definition: resource("Fonts/BeVietnamPro-Bold");
+    -unity-text-align: middle-center;
+    -unity-text-outline-color: rgba(24, 42, 34, .92);
+    -unity-text-outline-width: 1px;
+    white-space: normal;
+}
+.startup-loading-subtitle {
+    flex-direction: row;
+    align-items: center;
+    margin-top: 1px;
+}
+.startup-loading-vista {
+    margin: 0 7px;
+    font-size: 18px;
+    letter-spacing: 6px;
+    color: #e3f1c6;
+    -unity-font-definition: resource("Fonts/BeVietnamPro-Bold");
+    -unity-text-align: middle-center;
+    -unity-text-outline-color: rgba(24, 42, 34, .92);
+    -unity-text-outline-width: 1px;
+}
+.startup-loading-rule {
+    width: 25px;
+    height: 2px;
+    border-radius: 1px;
+    background-color: #e3f1c6;
+}
+.startup-loading-footer {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 12%;
+    align-items: center;
+}
+.startup-loading-label {
+    margin: 0 0 7px;
+    font-size: 16px;
+    color: #fff9e9;
+    -unity-font-definition: resource("Fonts/BeVietnamPro-Bold");
+    -unity-text-align: middle-center;
+    -unity-text-outline-color: rgba(24, 42, 34, .9);
+    -unity-text-outline-width: 1px;
+}
+.startup-loading-track {
+    width: 62%;
+    max-width: 320px;
+    height: 12px;
+    border-width: 1px;
+    border-color: rgba(245, 249, 236, .7);
+    border-radius: 6px;
+    background-color: rgba(25, 45, 35, .74);
+    overflow: hidden;
+}
+.startup-loading-fill {
+    height: 100%;
+    border-radius: 5px;
+    background-color: #e0efca;
+}
+
+.shell {
+    width: 100%;
+    height: 100%;
+    max-width: 490px;
+    max-height: 850px;
+    align-items: center;
+    justify-content: center;
+    padding-left: 19px;
+    padding-right: 19px;
+    flex-shrink: 0;
+    background-color: #f9f9f1;
+    border-top-left-radius: 22px;
+    border-top-right-radius: 22px;
+}
+
+.header {
+    width: 100%;
+    max-width: 424px;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.brand {
+    font-size: 14px;
+    letter-spacing: 3px;
+    -unity-font-definition: resource("Fonts/BeVietnamPro-Bold");
+    color: #435c49;
+}
+
+.level {
+    font-size: 15px;
+    color: #435c49;
+}
+
+.meter {
+    width: 100%;
+    max-width: 424px;
+    height: 5px;
+    border-radius: 2.5px;
+    background-color: #e0e8dc;
+    overflow: hidden;
+    flex-shrink: 0;
+    margin-bottom: 20px;
+}
+
+.meter-fill {
+    height: 100%;
+    border-radius: 2.5px;
+    background-color: #659470;
+}
+
+.theme {
+    font-size: 37px;
+    -unity-font-definition: resource("Fonts/BeVietnamPro-Bold");
+    -unity-text-align: middle-center;
+    margin: 0;
+}
+
+.targets {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+    max-width: 424px;
+    margin-bottom: 13px;
+}
+
+.target {
+    font-size: 14px;
+    -unity-font-definition: resource("Fonts/BeVietnamPro-Bold");
+    letter-spacing: .7px;
+    padding: 4px 9px;
+    margin: 3px;
+    border-radius: 10px;
+    background-color: #eaf0e6;
+    color: #294235;
+}
+
+.board {
+    flex-shrink: 0;
+    background-color: #ffffff;
+    border-radius: 14px;
+    overflow: hidden;
+    -unity-font-definition: resource("Fonts/BeVietnamPro-Bold");
+    color: #25382d;
+}
+
+.board-slot {
+    width: 100%;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+}
+
+.play-shell > .header {
+    flex-shrink: 0;
+}
+
+.row {
+    flex: 1 0 0;
+    flex-direction: row;
+}
+
+.letter {
+    flex: 1 0 0;
+    -unity-text-align: middle-center;
+    margin: 0;
+    padding: 0;
+}
+
+.controls {
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 424px;
+}
+
+.primary, .secondary {
+    min-height: 46px;
+    background-image: none;
+    border-width: 0;
+    border-radius: 12px;
+    font-size: 17px;
+    -unity-font-definition: resource("Fonts/BeVietnamPro-Bold");
+    padding: 0 16px;
+    margin: 0;
+    background-color: #315b46;
+    color: #ffffff;
+}
+
+.primary { min-width: 150px; }
+.primary:hover, .primary:focus { background-color: #407459; }
+.primary:active { background-color: #254937; }
+.primary:disabled { background-color: #dce5d9; color: #4a6253; opacity: 1; }
+.secondary { background-color: #e8eee3; color: #294235; }
+.secondary:hover, .secondary:focus { background-color: #d8e5d7; }
+.secondary:active { background-color: #c9dac9; }
+
+.overlay {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(21, 39, 28, .72);
+}
+
+.card {
+    width: 86%;
+    max-width: 370px;
+    padding: 27px 22px;
+    align-items: center;
+    background-color: #f9f9f1;
+    border-radius: 18px;
+}
+
+.card-heading {
+    -unity-font-definition: resource("Fonts/BeVietnamPro-Bold");
+    font-size: 31px;
+}
+
+.card-detail {
+    white-space: normal;
+    -unity-text-align: middle-center;
+    margin: 5px 0 20px;
+}
+
+.play-shell { padding: 4px 6px 0; overflow: hidden; }
+.play-shell-scenic { background-color: transparent; }
+.play-shell .header { margin-bottom: 4px; }
+.gameplay-header-actions { flex-direction: row; align-items: center; flex-shrink: 0; }
+.gameplay-header-actions .auto-win { min-height: 44px; padding: 4px 7px; font-size: 12px; }
+.play-shell .header .level { min-width: 0; flex-shrink: 1; white-space: normal; -unity-text-align: middle-center; }
+.play-shell .meter { margin-bottom: 6px; }
+.play-shell > .board-slot { flex: 1 1 0; min-height: 0; }
+.puzzle-card {
+    width: 100%;
+    flex-shrink: 0;
+    border-radius: 12px;
+    overflow: hidden;
+    background-color: rgba(249, 249, 241, .95);
+}
+.puzzle-card > .theme {
+    background-color: #315b46;
+    color: #ffffff;
+    white-space: normal;
+    font-size: 21px;
+    padding: 4px 8px;
+}
+.puzzle-clues { align-items: center; padding: 4px 6px 6px; }
+.play-shell .targets { max-width: none; margin: 0; }
+.board-feedback {
+    position: absolute;
+    left: 12px;
+    right: 12px;
+    bottom: 8px;
+    min-height: 26px;
+    -unity-text-align: middle-center;
+    white-space: normal;
+    font-size: 13px;
+    color: #4a6253;
+}
+.play-shell-scenic .level, .board-feedback {
+    background-color: rgba(249, 249, 241, .95);
+    border-radius: 8px;
+    padding: 1px 7px;
+}
+.timer {
+    color: #7c4f32;
+    -unity-font-definition: resource("Fonts/BeVietnamPro-Bold");
+    font-size: 13px;
+    margin: 0 0 5px;
+}
+
+.board-controls {
+    width: 100%;
+    max-width: 424px;
+    flex-direction: row;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-bottom: 5px;
+}
+
+.compact, .compact-active, .wallet, .boost {
+    background-color: #e6eee3;
+    color: #294235;
+    border-width: 0;
+    border-radius: 9px;
+    min-height: 38px;
+    background-image: none;
+    font-size: 14px;
+    -unity-font-definition: resource("Fonts/BeVietnamPro-Bold");
+    padding: 4px 10px;
+    margin: 2px 3px;
+    white-space: normal;
+}
+
+.compact:hover, .compact:focus, .wallet:hover, .wallet:focus, .boost:hover, .boost:focus {
+    background-color: #d3e4d7;
+}
+
+.wallet {
+    background-color: #ede1bd;
+    color: #573f22;
+}
+
+.boost {
+    flex: 1 1 0;
+    background-color: #315b46;
+    color: white;
+}
+
+.boost:hover, .boost:focus, .compact-active {
+    background-color: #407459;
+    color: white;
+}
+
+.boost:disabled { background-color: #dce5d9; color: #4a6253; opacity: 1; }
+
+.target-chip {
+    align-items: center;
+    justify-content: center;
+    max-width: 98%;
+    min-height: 26px;
+    border-radius: 9px;
+    padding: 3px 8px;
+    margin: 2px;
+}
+.target-text {
+    font-size: 13px;
+    margin: 0;
+    max-width: 100%;
+    white-space: normal;
+    -unity-text-align: middle-center;
+    -unity-font-definition: resource("Fonts/BeVietnamPro-Bold");
+    color: #294235;
+}
+.target-current { background-color: #c8ddc8; }
+.tutorial-target { background-color: #e8ecd3; }
+.swipe-guide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 36px;
+    height: 42px;
+}
+.swipe-guide-note, .swipe-word {
+    position: absolute;
+    align-self: center;
+    -unity-text-align: middle-center;
+    -unity-font-definition: resource("Fonts/BeVietnamPro-Bold");
+    font-size: 13px;
+    color: #ffffff;
+    background-color: #2f5442;
+    border-width: 1px;
+    border-color: #ffffff;
+    margin: 0;
+}
+.swipe-guide-note {
+    bottom: 8px;
+    max-width: 94%;
+    padding: 7px 12px;
+    border-radius: 10px;
+    white-space: normal;
+}
+.swipe-word { padding: 4px 14px; border-radius: 14px; }
+.swipe-word.solved-word { color: #1d3628; }
+.board-control-group > .tutorial-pointed { overflow: visible; border-color: #e4ac45; }
+.tutorial-control-arrow {
+    position: absolute;
+    align-self: center;
+    top: -36px;
+    width: 30px;
+    height: 30px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    border-width: 1px;
+    border-color: #fcdf9c;
+    background-color: #9b571a;
+}
+.tutorial-control-arrow > .action-glyph { width: 22px; height: 22px; rotate: 90deg; }
+
+.large-puzzle .puzzle-card > .theme { font-size: 19px; }
+.large-puzzle .target-chip {
+    min-height: 22px;
+    padding: 2px 5px;
+}
+.large-puzzle .target-text { font-size: 11px; }
+
+.hub {
+    width: 100%;
+    height: 100%;
+    max-width: 490px;
+    max-height: 850px;
+    padding: 12px 18px 8px;
+    background-color: #f9f9f1;
+    border-top-left-radius: 22px;
+    border-top-right-radius: 22px;
+    overflow: hidden;
+}
+
+.hub-top, .profile-line, .modal-header {
+    align-items: center;
+    flex-direction: row;
+    flex-shrink: 0;
+}
+
+.hub-top {
+    min-height: 55px;
+    margin-bottom: 6px;
+}
+.hub-top .brand { flex-grow: 1; letter-spacing: 1.6px; }
+.hub-top .wallet { margin-left: auto; }
+.page-title {
+    font-size: 31px;
+    -unity-font-definition: resource("Fonts/BeVietnamPro-Bold");
+    white-space: normal;
+    margin: 2px 0 12px;
+}
+.hub-scenic { background-color: transparent; }
+.hub-scenic > .page-title, .hub-scenic > .page-title-row > .page-title {
+    align-self: flex-start;
+    max-width: 100%;
+    padding: 3px 11px 5px;
+    border-radius: 11px;
+    background-color: rgba(249, 249, 241, .93);
+    color: #244735;
+}
+.page-title-row {
+    flex-direction: row;
+    align-items: center;
+    flex-shrink: 0;
+    margin: 2px 0 12px;
+}
+.hub-scenic > .page-title-row > .page-title {
+    align-self: center;
+    min-width: 0;
+    margin: 0;
+}
+.page-title-actions {
+    flex-direction: row;
+    align-items: center;
+    flex-shrink: 0;
+    margin-left: 8px;
+}
+.page-scroll { flex: 1 1 0; min-height: 0; }
+.page-scroll .unity-scroll-view__content-container { padding: 1px 2px 8px; }
+.page-scroll .primary, .page-scroll .secondary { margin-top: 8px; }
+
+.home-page { padding-bottom: 0; }
+.home-content {
+    flex: 1 1 0;
+    min-height: 0;
+    padding: 1px 2px 8px;
+    overflow: hidden;
+}
+.home-actions {
+    flex-direction: row;
+    align-items: stretch;
+    flex-shrink: 0;
+}
+.home-action-slot { width: 50%; flex-shrink: 0; }
+.home-play-slot { padding-right: 4px; }
+.home-progress-slot { padding-left: 4px; }
+.home-action-slot > .play-cta, .home-action-slot > .home-route {
+    flex-grow: 1;
+    min-width: 0;
+    min-height: 66px;
+    margin: 0;
+}
+.play-cta {
+    width: 50%;
+    min-width: 0;
+    min-height: 66px;
+    align-self: flex-start;
+    flex-shrink: 0;
+    font-size: 21px;
+}
+.home-action-slot > .play-cta { width: 100%; }
+.home-route { padding: 8px 10px; justify-content: center; }
+.home-route .entry-title { font-size: 13px; }
+.home-route .icon-stat { margin: 3px 0 2px; }
+.home-route .stat-value { font-size: 12px; flex-shrink: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.home-route .route-meter { height: 5px; }
+
+.tabs {
+    width: 100%;
+    max-width: 490px;
+    height: 58px;
+    padding: 0 18px;
+    flex-direction: row;
+    align-items: center;
+    flex-shrink: 0;
+}
+.tab {
+    flex: 1 1 0;
+    background-color: transparent;
+    border-width: 0;
+    border-radius: 10px;
+    min-height: 44px;
+    margin: 0 2px;
+    padding: 2px 3px;
+    font-size: 13px;
+    -unity-font-definition: resource("Fonts/BeVietnamPro-Bold");
+    white-space: normal;
+    color: #345c49;
+}
+.home-scenery-space { flex: 1 1 0; min-height: 0; }
+.trail-art {
+    height: 135px;
+    width: 100%;
+    flex-shrink: 0;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.destination-background {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    width: auto;
+    height: auto;
+    opacity: 0.65;
+}
+.home-destination {
+    align-self: center;
+    align-items: center;
+    flex-shrink: 0;
+    max-width: 100%;
+    margin-top: 10px;
+    padding: 5px 18px 9px;
+    border-radius: 16px;
+    background-color: rgba(249, 249, 241, .93);
+}
+.home-destination-title {
+    max-width: 100%;
+    color: #244735;
+    font-size: 28px;
+    -unity-font-definition: resource("Fonts/BeVietnamPro-Bold");
+    -unity-text-align: middle-center;
+    white-space: normal;
+    margin: 0;
+}
+.destination-equalizer {
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    height: 17px;
+    margin-top: 3px;
+}
+.destination-equalizer-bar {
+    width: 5px;
+    height: 16px;
+    margin: 0 2px;
+    border-radius: 3px;
+    background-color: #438365;
+    scale: 1 0.2;
+}
+
+.profile-line {
+    min-height: 52px;
+    background-color: #ebf1e6;
+    border-radius: 13px;
+    padding: 2px 6px 2px 8px;
+    margin-bottom: 8px;
+}
+.profile-line > .avatar { width: 34px; height: 34px; flex-shrink: 0; }
+.profile-name {
+    flex: 1 1 0;
+    min-width: 0;
+    padding: 0;
+    margin: 0 7px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-size: 15px;
+    -unity-font-definition: resource("Fonts/BeVietnamPro-Bold");
+}
+.profile-line .stat-row { flex-shrink: 0; }
+.profile-line .icon-stat { margin: 0 6px 0 0; }
+.profile-line .stat-value { font-size: 12px; }
+.profile-line > .compact { flex-shrink: 0; margin: 0; }
+.avatar {
+    width: 45px;
+    height: 45px;
+    border-radius: 12px;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+}
+.trail-icon { width: 28px; height: 25px; flex-shrink: 0; }
+.avatar-frame { border-width: 3px; border-color: #eac775; }
+.avatar-choices { flex-direction: row; justify-content: space-between; margin: 7px 0 14px; }
+.avatar-choice { background-color: #e6eee3; border-width: 2px; border-color: transparent; border-radius: 10px; padding: 3px; margin: 1px; }
+.avatar-selected { border-color: #437c5a; }
+
+.entry {
+    background-color: #ebf1e6;
+    flex-shrink: 0;
+    border-radius: 13px;
+    padding: 11px 13px;
+    margin-bottom: 8px;
+}
+.entry .compact { align-self: flex-start; margin: 6px 0 0; background-color: #d7e8d9; }
+.journey-destination, .collection-stamp {
+    flex-direction: row;
+    align-items: stretch;
+    border-left-width: 4px;
+    border-left-color: transparent;
+}
+.journey-completed { background-color: #f4edda; border-left-color: #bd9451; }
+.journey-current { background-color: #e0eee0; border-left-color: #3e825b; }
+.journey-upcoming { background-color: #eef0e9; border-left-color: #c4ccc1; }
+.journey-destination-details {
+    flex: 1 1 0;
+    min-width: 0;
+    justify-content: center;
+    margin-right: 10px;
+}
+.journey-destination-art {
+    width: 35%;
+    height: auto;
+    min-height: 64px;
+    border-radius: 8px;
+}
+.journey-upcoming .journey-destination-art {
+    opacity: .48;
+    -unity-background-image-tint-color: #c5cdc7;
+}
+.journey-status {
+    align-self: flex-start;
+    max-width: 100%;
+    min-height: 21px;
+    flex-direction: row;
+    align-items: center;
+    border-radius: 8px;
+    padding: 2px 6px;
+    margin: 3px 0;
+}
+.journey-completed .journey-status { background-color: #e9d6a8; }
+.journey-current .journey-status { background-color: #c3dec7; }
+.journey-upcoming .journey-status { background-color: #dce2d9; }
+.ranking-reward { background-color: #f3e6c5; }
+.ranking-reward .stat-row { flex-wrap: wrap; }
+.ranking-reward .stat-value { -unity-font-definition: resource("Fonts/BeVietnamPro-Bold"); }
+.ranking-reward-received { background-color: #c3dec7; }
+.ranking-reward-pending { background-color: #e9d6a8; }
+.journey-status .action-glyph { width: 14px; height: 14px; margin-right: 4px; }
+.journey-status-text {
+    flex-shrink: 1;
+    margin: 0;
+    white-space: normal;
+    font-size: 12px;
+    color: #294235;
+    -unity-font-definition: resource("Fonts/BeVietnamPro-Bold");
+}
+.journey-detail { margin: 1px 0; color: #375656; font-size: 13px; white-space: normal; }
+.journey-current .route-meter { height: 4px; margin-top: 4px; }
+.entry-title { font-size: 18px; -unity-font-definition: resource("Fonts/BeVietnamPro-Bold"); margin: 0; white-space: normal; }
+.body { color: #375656; white-space: normal; font-size: 15px; margin: 4px 0 7px; }
+.route-meter { height: 7px; background-color: #d7e4d8; border-radius: 4px; overflow: hidden; margin-top: 4px; }
+.segment { flex-direction: row; margin-bottom: 10px; }
+.segment > Button { flex-grow: 1; min-height: 38px; }
+.collection-stamp { align-items: center; }
+.collection-stamp-details { flex: 1 1 0; min-width: 0; margin-right: 8px; }
+.collection-stamp-details > .coin-badge { margin-right: 0; }
+.activity-card { flex-direction: row; align-items: center; }
+.activity-details { flex: 1 1 0; min-width: 0; margin-right: 10px; }
+.activity-illustration {
+    width: 32%;
+    max-width: 110px;
+    height: 90px;
+    flex-shrink: 0;
+    border-radius: 10px;
+    background-color: #dfe9de;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.page-scroll .activity-details .play-cta { width: 100%; max-width: 135px; min-height: 48px; margin-top: 2px; font-size: 16px; }
+.postage-stamp { width: 32%; max-width: 102px; height: 88px; flex-shrink: 0; }
+.postage-stamp > .postage-stamp-photo {
+    position: absolute;
+    top: 9px;
+    bottom: 9px;
+    left: 9px;
+    right: 9px;
+    width: auto;
+    height: auto;
+    border-width: 1px;
+    border-color: rgba(75, 68, 44, .45);
+}
+.postage-stamp-locked > .postage-stamp-photo {
+    opacity: .57;
+    -unity-background-image-tint-color: #cdd3c5;
+}
+.calendar { flex-wrap: wrap; flex-direction: row; padding: 4px 0; }
+.calendar-label, .calendar-day { width: 14.28%; height: 33px; font-size: 13px; margin: 0; -unity-text-align: middle-center; }
+.calendar-label { color: #4a6253; -unity-font-definition: resource("Fonts/BeVietnamPro-Bold"); }
+.calendar-current, .calendar-cleared { border-radius: 8px; -unity-font-definition: resource("Fonts/BeVietnamPro-Bold"); }
+.calendar-current { background-color: #ede1bd; }
+.calendar-cleared { background-color: #c5e0c6; }
+.daily-calendar-card { overflow: hidden; background-color: #203e35; }
+.daily-calendar-card > .daily-calendar-art, .daily-calendar-shade {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    width: auto;
+    height: auto;
+}
+.daily-calendar-shade { background-color: rgba(16, 36, 31, .72); }
+.daily-calendar-card .entry-title, .daily-calendar-card .daily-streak-number,
+.daily-calendar-card .calendar-label, .daily-calendar-card .calendar-day { color: #ffffff; }
+.daily-calendar-card .calendar-current, .daily-calendar-card .calendar-cleared { color: #1d3628; }
+.daily-card-heading { flex-direction: row; align-items: center; min-height: 34px; }
+.daily-card-heading .entry-title { flex-shrink: 1; }
+.daily-streak-count {
+    flex-direction: row;
+    align-items: center;
+    flex-shrink: 0;
+    margin-left: auto;
+    padding-left: 6px;
+}
+.daily-streak-number {
+    margin: 0 0 0 4px;
+    font-size: 16px;
+    -unity-font-definition: resource("Fonts/BeVietnamPro-Bold");
+}
+.daily-card-heading > .daily-wisdom-icon { width: 28px; height: 28px; margin-right: 8px; }
+
+.card {
+    width: 91%;
+    height: 520px;
+    max-height: 85%;
+    max-width: 410px;
+    padding: 14px 15px;
+    align-items: stretch;
+}
+.modal-header { justify-content: space-between; margin-bottom: 12px; }
+.card-heading { font-size: 25px; flex: 1 1 auto; white-space: normal; margin: 0; }
+.modal-content { flex: 1 1 0; min-height: 0; }
+.modal-content .unity-scroll-view__content-container { padding: 2px 2px 8px; }
+.modal-content .primary, .modal-content .secondary { width: 100%; margin: 7px 0 0; }
+.modal-content .play-cta { width: 50%; }
+.card-fit-content { height: auto; max-width: 360px; }
+.card-fit-content .modal-content { flex: 0 1 auto; }
+.settings-popup, .profile-popup, .shop-popup { width: 88%; max-width: 350px; padding: 12px 14px; }
+.settings-popup .modal-header, .profile-popup .modal-header, .shop-popup .modal-header { margin-bottom: 8px; }
+.settings-popup .setting { margin: 6px 0 2px; }
+.profile-popup .name-field { margin: 2px 0 0; }
+.profile-popup .avatar-choices { margin: 8px 0 4px; }
+.settings-popup .unity-scroll-view__content-container,
+.profile-popup .unity-scroll-view__content-container { padding-bottom: 3px; }
+.win-popup { width: 87%; max-width: 340px; padding-top: 10px; padding-bottom: 10px; }
+.win-popup .modal-header { margin-bottom: 8px; }
+.win-popup .modal-header-with-close { min-height: 48px; padding: 0 48px; align-items: center; }
+.win-popup .modal-header-with-close > .compact { position: absolute; right: 0; top: 0; }
+.win-popup .card-heading, .win-popup .entry-title, .win-popup .body, .win-popup .stat-value {
+    -unity-text-align: middle-center;
+}
+.win-popup .coin-badge, .win-popup .trail-art { align-self: center; }
+.win-popup .coin-badge { margin-left: 0; margin-right: 0; }
+.win-popup .icon-heading { justify-content: center; }
+.win-popup .trail-art { height: 110px; border-radius: 9px; margin-bottom: 5px; }
+.win-actions { flex-direction: row; margin-top: 7px; }
+.modal-content .win-actions > .primary, .modal-content .win-actions > .secondary {
+    flex: 1 1 0;
+    width: auto;
+    min-width: 0;
+    min-height: 48px;
+    align-self: stretch;
+    font-size: 15px;
+    margin: 0;
+    padding: 0 8px;
+}
+.modal-content .win-actions > .secondary { margin-left: 8px; }
+.setting, .name-field { margin: 10px 0; min-height: 32px; }
+.name-field { flex-direction: column; }
+.name-field .unity-base-field__label { margin-bottom: 4px; }
+.profile-popup .name-field .unity-base-field__label {
+    color: #375656;
+    font-size: 13px;
+    -unity-font-definition: resource("Fonts/BeVietnamPro-Bold");
+}
+.profile-popup .name-field .unity-text-field__input {
+    min-height: 44px;
+    padding: 0 12px;
+    background-color: #ffffff;
+    color: #294235;
+    font-size: 16px;
+    -unity-text-align: middle-left;
+    border-width: 1px;
+    border-color: #b8c9b9;
+    border-radius: 10px;
+}
+.profile-popup .name-field:focus-within .unity-text-field__input { border-color: #437c5a; }
+.shop-balance { font-size: 28px; -unity-font-definition: resource("Fonts/BeVietnamPro-Bold"); margin: 0 0 12px; color: #745723; }
+.shop-popup .modal-content .icon-heading { margin-bottom: 5px; }
+.shop-popup .shop-offer .icon-heading { margin-bottom: 0; }
+.shop-offer .entry-title { flex-shrink: 1; }
+.shop-availability { color: #4a6253; font-size: 13px; margin: 3px 0 0 31px; }
+.shop-cart {
+    width: 18px;
+    height: 18px;
+    margin: 0 0 0 4px;
+}
+.shop-reward-dot {
+    display: none;
+    position: absolute;
+    top: -3px;
+    right: -3px;
+    width: 11px;
+    height: 11px;
+    border-width: 1px;
+    border-color: #ffffff;
+    border-radius: 6px;
+    background-color: #d04449;
+}
+.shop-reward-ready > .shop-reward-dot { display: flex; }
+.wallet.shop-reward-ready { overflow: visible; }
+
+.cross-heading {
+    margin: 0 0 8px;
+    font-size: 20px;
+    -unity-font-definition: resource("Fonts/BeVietnamPro-Bold");
+    -unity-text-align: middle-center;
+    white-space: normal;
+}
+.crossword-content > .entry { padding: 6px 9px; margin-bottom: 5px; }
+.crossword-content > .entry .entry-title { font-size: 15px; }
+.crossword-content > .entry .body { font-size: 13px; margin: 3px 0 1px; }
+.crossword-content .cross-grid { margin-bottom: 6px; }
+.crossword-content .cross-key { min-height: 30px; }
+.cross-grid {
+    align-self: center;
+    align-items: center;
+    flex-shrink: 0;
+    padding: 5px 0;
+    margin: 0 0 12px;
+    border-radius: 14px;
+    background-color: #ebf1e6;
+}
+.cross-grid > .cross-row { width: 100%; flex: 1 1 0; min-height: 0; }
+.cross-row, .key-row { flex-direction: row; justify-content: center; }
+.cross-cell, .cross-block {
+    flex: 1 1 0;
+    min-width: 0;
+    margin: 2px;
+    padding: 0;
+    border-radius: 6px;
+    background-color: #e3eae0;
+    border-width: 0;
+}
+.cross-cell { color: #294235; background-color: white; font-size: 21px; -unity-font-definition: resource("Fonts/BeVietnamPro-Bold"); }
+.cross-empty { font-size: 12px; -unity-text-align: upper-left; }
+.cross-selected { background-color: #c2ddc6; }
+.cross-key {
+    flex: 1 1 0;
+    max-width: 41px;
+    min-height: 35px;
+    margin: 2px;
+    padding: 0;
+    background-color: #e3ede1;
+    color: #314f42;
+    border-width: 0;
+    border-radius: 5px;
+    -unity-font-definition: resource("Fonts/BeVietnamPro-Bold");
+}
+.cross-key:hover { background-color: #c5dfcb; }
+
+.icon-action {
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding-left: 8px;
+    padding-right: 8px;
+}
+
+.icon-action.compact, .icon-action.compact-active, .icon-action.wallet {
+    min-width: 44px;
+    min-height: 44px;
+}
+
+.action-glyph {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+}
+
+.icon-action.primary .action-glyph {
+    width: 26px;
+    height: 26px;
+}
+
+.icon-action .icon-currency, .icon-action.primary .icon-currency {
+    width: 14px;
+    height: 14px;
+    margin-left: 5px;
+}
+
+.icon-value {
+    color: #294235;
+    font-size: 15px;
+    -unity-font-definition: resource("Fonts/BeVietnamPro-Bold");
+    margin: 0 0 0 4px;
+    padding: 0;
+}
+
+.primary .icon-value, .boost .icon-value, .compact-active .icon-value {
+    color: #ffffff;
+}
+
+.wallet .icon-value { color: #573f22; }
+.icon-action.primary:disabled, .icon-action.boost:disabled { background-color: #63786a; }
+.icon-action.compact:disabled { opacity: 0.55; }
+.icon-action.boost { min-height: 44px; }
+.icon-action.tab .action-glyph { width: 26px; height: 26px; }
+
+.icon-setting, .icon-heading {
+    flex-direction: row;
+    align-items: center;
+}
+
+.icon-setting {
+    min-height: 44px;
+    justify-content: space-between;
+    padding: 0 9px;
+    background-color: #ebf1e6;
+    border-radius: 9px;
+    margin-bottom: 8px;
+}
+
+.icon-toggle {
+    min-width: 44px;
+    min-height: 38px;
+    margin: 0;
+}
+
+.icon-toggle .unity-toggle__input { justify-content: center; }
+.icon-toggle-labeled { flex-grow: 1; margin-left: 8px; }
+.icon-toggle-labeled .unity-base-field__label {
+    flex-grow: 1;
+    min-width: 0;
+    font-size: 15px;
+    -unity-text-align: middle-left;
+}
+.icon-toggle-labeled .unity-toggle__input { flex-grow: 0; min-width: 44px; }
+.setting-switch .unity-toggle__checkmark { display: none; }
+.setting-switch .unity-toggle__input { min-width: 64px; }
+.switch-track {
+    width: 64px;
+    height: 28px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 4px;
+    border-width: 1px;
+    border-color: transparent;
+    border-radius: 14px;
+    background-color: #52645b;
+}
+.switch-track.switch-on { flex-direction: row-reverse; background-color: #367451; }
+.setting-switch:focus .switch-track { border-color: #ffffff; }
+.switch-thumb { width: 20px; height: 20px; border-radius: 10px; background-color: #ffffff; }
+.switch-state {
+    color: #ffffff;
+    font-size: 10px;
+    -unity-font-definition: resource("Fonts/BeVietnamPro-Bold");
+    margin: 0 3px;
+    padding: 0;
+}
+.icon-heading > .action-glyph { margin-right: 7px; }
+.icon-heading .shop-balance { margin: 0; }
+.stat-row, .icon-stat {
+    flex-direction: row;
+    align-items: center;
+}
+.icon-stat { margin: 4px 11px 3px 0; }
+.icon-stat .action-glyph { width: 17px; height: 17px; margin-right: 4px; }
+.stat-value { margin: 0; font-size: 14px; color: #375656; }
+.stat-inverse .stat-value { color: #e1eee1; }
+.coin-badge {
+    align-self: flex-start;
+    max-width: 100%;
+    padding: 5px 9px;
+    border-radius: 9px;
+    background-color: #f1e3bc;
+}
+.coin-badge .stat-value {
+    color: #5c4021;
+    -unity-font-definition: resource("Fonts/BeVietnamPro-Bold");
+    min-width: 0;
+    flex-shrink: 1;
+    white-space: normal;
+}
+.modal-content .coin-badge .stat-value { font-size: 17px; }
+
+.play-shell > .board-controls { justify-content: space-between; align-items: center; max-width: 470px; }
+.board-control-group { flex-direction: row; align-items: center; }
+.board-control-group > .icon-action { margin: 2px; padding: 3px; }
+.board-control-group > .compact { min-width: 36px; }
+.board-control-group .action-glyph { width: 19px; height: 19px; }
+.board-control-group > .boost {
+    flex: 0 0 50.4px;
+    width: 50.4px;
+    height: 50.4px;
+    border-radius: 25.2px;
+    flex-direction: column;
+    overflow: visible;
+    margin-left: 4px;
+    margin-right: 4px;
+}
+.board-control-group > .boost > .action-glyph { width: 24.15px; height: 24.15px; }
+.boost-price {
+    flex-direction: row;
+    align-items: center;
+    flex-shrink: 0;
+}
+.boost-price .icon-value { font-size: 11px; margin: 0; white-space: nowrap; }
+.boost .boost-price .icon-currency { width: 11px; height: 11px; margin-left: 2px; }
+.boost-uses {
+    position: absolute;
+    top: -3px;
+    right: -3px;
+    min-width: 19px;
+    height: 19px;
+    border-width: 1px;
+    border-color: #f9f9f1;
+    border-radius: 10px;
+    background-color: #be3e42;
+    color: white;
+    -unity-font-definition: resource("Fonts/BeVietnamPro-Bold");
+    -unity-text-align: middle-center;
+    font-size: 11px;
+    margin: 0;
+    padding: 0 2px;
+}
+
+.icon-action, .win-actions > .primary, .win-actions > .secondary {
+    border-width: 1px;
+    border-bottom-width: 3px;
+    border-color: #b8c9b9;
+    border-bottom-color: #9bad9e;
+    transition-property: translate, background-color, border-bottom-color;
+    transition-duration: 80ms;
+}
+.icon-action.wallet {
+    border-color: #cfb777;
+    border-bottom-color: #af9555;
+}
+.icon-action.boost, .icon-action.compact-active, .icon-action.primary, .win-actions > .primary {
+    border-color: #47735c;
+    border-bottom-color: #1f3b2c;
+}
+.board-control-group > .icon-action.boost { padding-top: 1px; padding-bottom: 1px; }
+.icon-action.tab {
+    background-color: #f2f5ee;
+    border-color: #e1e8de;
+    border-bottom-color: #cedbcf;
+}
+.icon-action.tab:hover, .icon-action.tab:focus { background-color: #e5eee5; }
+.icon-action.tab-active {
+    background-color: #d4e7d8;
+    border-color: #b8d2be;
+    border-bottom-color: #9fbaa5;
+}
+.icon-action:active, .win-actions > .primary:active, .win-actions > .secondary:active {
+    translate: 0 1px;
+    border-bottom-color: transparent;
+}
+.icon-action:disabled { border-color: #a8b5aa; border-bottom-color: #87988a; }
