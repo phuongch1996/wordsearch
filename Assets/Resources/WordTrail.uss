@@ -296,9 +296,14 @@
 .play-shell { padding: 4px 6px 0; overflow: hidden; }
 .play-shell-scenic { background-color: transparent; }
 .play-shell .header { margin-bottom: 4px; }
+.gameplay-header-side { flex: 1 1 0; min-width: 0; flex-direction: row; }
+.gameplay-header-end { justify-content: flex-end; }
 .gameplay-header-actions { flex-direction: row; align-items: center; flex-shrink: 0; }
 .gameplay-header-actions .auto-win { min-height: 44px; padding: 4px 7px; font-size: 12px; }
-.play-shell .header .level { min-width: 0; flex-shrink: 1; white-space: normal; -unity-text-align: middle-center; }
+.play-shell .header .level { min-width: 0; max-width: 33%; flex-shrink: 1; white-space: normal; -unity-text-align: middle-center; }
+.play-shell .gameplay-header-stacked { flex-wrap: wrap; justify-content: center; }
+.gameplay-header-stacked > .gameplay-header-side { flex: 0 0 50%; }
+.play-shell .gameplay-header-stacked > .level { width: 100%; margin: 0; }
 .play-shell .meter { margin-bottom: 6px; }
 .play-shell > .board-slot { flex: 1 1 0; min-height: 0; }
 .puzzle-card {

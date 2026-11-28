@@ -20,7 +20,7 @@ namespace WordPuzzle
         private static readonly Color HintColor = new(.91f, .69f, .37f);
         private const int HintPrice = 100, BurstPrice = 200, WindPrice = 250;
         private const int RotateLevel = 2, HintLevel = 4, BurstLevel = 6, WindLevel = 8;
-        private const int StreakClearLevel = 5, WisdomClearLevel = 6, ChallengeClearLevel = 24;
+        private const int DailyRewardsClearLevel = 5, ChallengeClearLevel = 24;
         private const float BannerHeightFraction = .11f;
         private const float GridHeightFraction = .50f;
         private const float WordGridHeightFraction = .60f;
@@ -52,8 +52,8 @@ namespace WordPuzzle
         private bool Timed => mode is TrailMode.Race or TrailMode.Duel or TrailMode.Dash;
         private bool CanRotate => mode != TrailMode.Campaign || progress.level + 1 >= RotateLevel;
         private bool BoosterUnlocked(int level) => mode != TrailMode.Campaign || progress.level + 1 >= level;
-        private bool StreakUnlocked => ClearedCampaignLevel(StreakClearLevel) || profile.lastPuzzleClear != 0;
-        private bool WisdomUnlocked => ClearedCampaignLevel(WisdomClearLevel) || profile.lastWisdomClaim != 0;
+        private bool StreakUnlocked => ClearedCampaignLevel(DailyRewardsClearLevel) || profile.lastPuzzleClear != 0;
+        private bool WisdomUnlocked => ClearedCampaignLevel(DailyRewardsClearLevel) || profile.lastWisdomClaim != 0;
         private bool ChallengeUnlocked => ClearedCampaignLevel(ChallengeClearLevel) ||
             profile.dailyClears.Count > 0 || profile.dailyDate != 0;
         private bool ClearedCampaignLevel(int level) => profile.completedCampaignLevels.Contains(level - 1);
@@ -306,11 +306,31 @@ namespace WordPuzzle
 #if UNITY_EDITOR || DEVELOPMENT_BUILD
             if (TestMode && !Complete) autoWin = AutoWin;
 #endif
-            AddGameplayBackButtons(top, autoWin);
-            Text(top, "level", !TrailContent.IsDaily(mode) ? L($"Level {progress.level + 1}", $"Màn {progress.level + 1}") : ModeName(mode));
-            var headerOptions = Add<VisualElement>(top, "gameplay-header-actions");
+            var startSlot = Add<VisualElement>(top, "gameplay-header-side");
+            var backActions = AddGameplayBackButtons(startSlot, autoWin);
+            var levelLabel = Text(top, "level", !TrailContent.IsDaily(mode) ? L($"Level {progress.level + 1}", $"Màn {progress.level + 1}") : ModeName(mode));
+            var endSlot = Add<VisualElement>(top, "gameplay-header-side");
+            endSlot.AddToClassList("gameplay-header-end");
+            var headerOptions = Add<VisualElement>(endSlot, "gameplay-header-actions");
             walletButton = ShopButton(headerOptions, RefreshBoard);
             settingsButton = IconButton(headerOptions, "compact", TrailIcon.Settings, L("Settings", "Cài đặt"), () => ShowSettings());
+            EventCallback<GeometryChangedEvent> fitLevelLabel = _ =>
+            {
+                float sideWidth = Mathf.Max(backActions.layout.width, headerOptions.layout.width);
+                float available = top.layout.width - 2f * sideWidth - 6f;
+                if (!float.IsFinite(available)) return;
+                bool stacked = available < 64f;
+                if (stacked != top.ClassListContains("gameplay-header-stacked"))
+                {
+                    top.EnableInClassList("gameplay-header-stacked", stacked);
+                    if (stacked) levelLabel.BringToFront();
+                    else top.Insert(1, levelLabel);
+                }
+                levelLabel.style.maxWidth = stacked ? top.layout.width : Mathf.Min(available, top.layout.width / 3f);
+            };
+            top.RegisterCallback(fitLevelLabel);
+            backActions.RegisterCallback(fitLevelLabel);
+            headerOptions.RegisterCallback(fitLevelLabel);
             var meter = Add<VisualElement>(shell, "meter");
             meterFill = Add<VisualElement>(meter, "meter-fill");
 

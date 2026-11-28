@@ -11,7 +11,7 @@ namespace WordPuzzle
         private const int StampCoins = 25;
         private const int DailyRewardGold = 20;
         private const int ActivityRewardGold = 15;
-        private const int CultureLevel = 11, FloraLevel = 31;
+        private const int CultureClearLevel = 10, FloraClearLevel = 30;
         private static readonly int[] CultureStamps = { 1, 4, 6, 8, 9, 13, 15, 16, 18, 19, 24, 27, 28 };
         private static readonly int[] FloraStamps = { 0, 3, 5, 10, 14, 17, 21, 22, 23, 25 };
         private VisualElement modal, navigation;
@@ -94,11 +94,12 @@ namespace WordPuzzle
                 : Add<TrailScrollView>(page, "page-scroll").contentContainer;
         }
 
-        private void AddGameplayBackButtons(VisualElement top, Action autoWin)
+        private VisualElement AddGameplayBackButtons(VisualElement top, Action autoWin)
         {
             var actions = Add<VisualElement>(top, "gameplay-header-actions");
             IconButton(actions, "compact", TrailIcon.Back, L("Back", "Quay lại"), ReturnFromGameplay);
             if (autoWin != null) ActionButton(actions, "compact", "Auto Win", autoWin).AddToClassList("auto-win");
+            return actions;
         }
 
         private void CreateNavigation()
@@ -608,11 +609,10 @@ namespace WordPuzzle
                 () => ShowCollection(false, FloraStamps));
             if (filter != null)
             {
-                int requiredLevel = filter == CultureStamps ? CultureLevel : FloraLevel;
-                if (!ClearedCampaignLevel(requiredLevel - 1))
+                int requiredClear = filter == CultureStamps ? CultureClearLevel : FloraClearLevel;
+                if (!ClearedCampaignLevel(requiredClear))
                 {
-                    Entry(page, filter == CultureStamps ? culture : flora,
-                        L($"Reach Level {requiredLevel} to unlock.", $"Đến màn {requiredLevel} để mở khóa."));
+                    AddCampaignLock(page, filter == CultureStamps ? culture : flora, requiredClear);
                     return;
                 }
             }
@@ -664,12 +664,12 @@ namespace WordPuzzle
             if (StreakUnlocked)
                 ShowDailyStreak(page);
             else
-                AddCampaignLock(page, L("Daily Streak", "Chuỗi ngày chơi"), StreakClearLevel);
+                AddCampaignLock(page, L("Daily Streak", "Chuỗi ngày chơi"), DailyRewardsClearLevel);
 
             if (WisdomUnlocked)
                 ShowDailyWisdom(page);
             else
-                AddCampaignLock(page, L("Daily Wisdom", "Trí tuệ hằng ngày"), WisdomClearLevel);
+                AddCampaignLock(page, L("Daily Wisdom", "Trí tuệ hằng ngày"), DailyRewardsClearLevel);
             if (section != null)
             {
                 var target = page.Q(section);
@@ -1038,19 +1038,17 @@ namespace WordPuzzle
         {
             (string title, string description, TrailIcon icon, Action go) feature = level switch
             {
-                StreakClearLevel => (L("Daily Streak unlocked", "Đã mở Chuỗi ngày chơi"),
-                    L("Solve one puzzle each day to build a seven-day streak.", "Giải một câu đố mỗi ngày để duy trì chuỗi bảy ngày."),
-                    TrailIcon.Calendar, () => ShowDaily("daily-streak")),
-                WisdomClearLevel => (L("Daily Wisdom unlocked", "Đã mở Trí tuệ hằng ngày"),
-                    L("Find two different four-letter words today to earn 10 Wisdom.", "Tìm hai từ khác nhau có bốn chữ cái trong hôm nay để nhận 10 điểm Trí tuệ."),
-                    TrailIcon.Hint, () => ShowDaily("daily-wisdom")),
+                DailyRewardsClearLevel => (L("Daily Streak and Wisdom unlocked", "Đã mở Chuỗi ngày chơi và Trí tuệ hằng ngày"),
+                    L("Solve one puzzle each day to build a streak. Find two different four-letter words in a day to earn 10 Wisdom.",
+                        "Giải một câu đố mỗi ngày để duy trì chuỗi. Tìm hai từ khác nhau có bốn chữ cái trong ngày để nhận 10 điểm Trí tuệ."),
+                    TrailIcon.Calendar, () => ShowDaily("daily-wisdom")),
                 ChallengeClearLevel => (L("Daily Challenge and Quotes unlocked", "Đã mở Thử thách hằng ngày và Trích dẫn"),
                     L("Solve a new puzzle each day and collect quotes in your notebook.", "Giải câu đố mới mỗi ngày và sưu tầm trích dẫn."),
                     TrailIcon.Quote, ShowDaily),
-                CultureLevel - 1 => (L("Culture stamps unlocked", "Đã mở tem Văn hóa"),
+                CultureClearLevel => (L("Culture stamps unlocked", "Đã mở tem Văn hóa"),
                     L("Browse the Culture stamps in your collection.", "Xem các tem Văn hóa trong bộ sưu tập."),
                     TrailIcon.Stamp, () => ShowCollection(false, CultureStamps)),
-                FloraLevel - 1 => (L("Flora stamps unlocked", "Đã mở tem Thực vật"),
+                FloraClearLevel => (L("Flora stamps unlocked", "Đã mở tem Thực vật"),
                     L("Browse the Flora stamps in your collection.", "Xem các tem Thực vật trong bộ sưu tập."),
                     TrailIcon.Stamp, () => ShowCollection(false, FloraStamps)),
                 _ => default
