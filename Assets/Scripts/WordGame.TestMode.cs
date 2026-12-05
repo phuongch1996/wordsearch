@@ -16,6 +16,18 @@ namespace WordPuzzle
             toggle.SetValueWithoutNotify(TestMode);
             var tools = new VisualElement();
             ActionButton(tools, "secondary", L("Select Level", "Chọn màn"), () => ShowTestLevelPicker(tab));
+#if !UNITY_EDITOR && (UNITY_ANDROID || UNITY_IOS)
+            var notificationStatus = new Label();
+            notificationStatus.style.whiteSpace = WhiteSpace.Normal;
+            ActionButton(tools, "secondary", L("Test notification", "Test thông báo"), () =>
+            {
+                var reminders = FindFirstObjectByType<ReminderNotifications>();
+                notificationStatus.text = reminders != null && reminders.ScheduleTest()
+                    ? L("Scheduled in 3 seconds.", "Đã hẹn gửi sau 3 giây.")
+                    : L("Allow notifications in device settings.", "Bật thông báo trong cài đặt máy.");
+            });
+            tools.Add(notificationStatus);
+#endif
             if (TestMode) parent.Add(tools);
 
             toggle.RegisterValueChangedCallback(evt =>
