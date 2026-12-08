@@ -1,364 +1,364 @@
 {
   "messages": [
     {
-      "title": "🌞 Chào ngày mới, thám tử chữ!",
-      "body": "Một ván Word Trail để khởi động nhé. Bạn sẽ tìm thấy từ nào đầu tiên?"
+      "title": "🌞 Good morning, word detective!",
+      "body": "Warm up with a round of Word Trail. Which word will you spot first?"
     },
     {
-      "title": "🧩 Các ô chữ đang đợi",
-      "body": "Nối vài chữ cái và xem từ nào hiện ra hôm nay."
+      "title": "🧩 The grid is waiting",
+      "body": "Connect a few letters and see what word pops out today."
     },
     {
-      "title": "🍵 Nghỉ tay một chút",
-      "body": "Pha tách trà rồi ghép vài từ cho vui nhé."
+      "title": "🍵 Time for a tea break",
+      "body": "Put the kettle on and find a few words while it warms up."
     },
     {
-      "title": "🔎 Từ nào đang nấp?",
-      "body": "Nhìn theo hướng khác, có thể bạn sẽ thấy ngay."
+      "title": "🔎 Which word is hiding?",
+      "body": "Try looking in a different direction. You might spot it right away."
     },
     {
-      "title": "🐝 Ong nhỏ tìm chữ",
-      "body": "Lướt tay qua bảng chữ để tìm một từ ngọt như mật."
+      "title": "🐝 Busy bee, meet the grid",
+      "body": "Follow a trail of letters and see what sweet little word you find."
     },
     {
-      "title": "🌈 Cầu vồng chữ cái",
-      "body": "Tìm một từ trước, rồi xem bảng còn giấu gì."
+      "title": "🌈 A rainbow of letters",
+      "body": "Start with one word and see what else the grid is hiding."
     },
     {
-      "title": "🦊 Cáo con tinh mắt",
-      "body": "Bạn thử tìm một từ bắt đầu ở góc bảng nhé."
+      "title": "🦊 An eagle-eyed little fox",
+      "body": "Can you find a word that starts in a corner?"
     },
     {
-      "title": "🍪 Một ván giòn tan",
-      "body": "Có vài phút rảnh? Mở Word Trail và thử một màn."
+      "title": "🍪 A crunchy little break",
+      "body": "Got a few minutes? Open Word Trail and try a puzzle."
     },
     {
-      "title": "🚀 Bay qua bảng chữ",
-      "body": "Vuốt qua các ô để đưa từ tiếp theo lên đường."
+      "title": "🚀 Blast off across the grid",
+      "body": "Swipe across the letters and send your next word on its way."
     },
     {
-      "title": "🌻 Một chút nắng vàng",
-      "body": "Dành một phút cho trò tìm chữ bạn thích nhé."
+      "title": "🌻 A little sunshine",
+      "body": "Take a minute to unwind with a word puzzle."
     },
     {
-      "title": "🦉 Cú mèo nháy mắt",
-      "body": "Tối nay bạn muốn thử tìm một từ dài không?"
+      "title": "🦉 Night owl on the lookout",
+      "body": "Want to hunt for a long word this evening?"
     },
     {
-      "title": "🎈 Thả bóng chữ",
-      "body": "Chọn một chữ bất kỳ và xem nó nối được thành từ gì."
+      "title": "🎈 Send a letter balloon flying",
+      "body": "Pick any letter and see what word you can build from it."
     },
     {
-      "title": "🍉 Một miếng mát lành",
-      "body": "Đổi nhịp một chút với vài đường nối trên bảng."
+      "title": "🍉 A refreshing little break",
+      "body": "Change things up with a few swipes across the grid."
     },
     {
-      "title": "🐢 Rùa con đi tìm từ",
-      "body": "Cứ thong thả, chữ nằm đó chờ bạn nhận ra."
+      "title": "🐢 Slow and steady finds the word",
+      "body": "Take your time. The letters will be there when you're ready."
     },
     {
-      "title": "🌙 Một màn dưới trăng",
-      "body": "Ghép vài từ rồi nghỉ ngơi nhé."
+      "title": "🌙 A puzzle by moonlight",
+      "body": "Find a few words before you wind down for the night."
     },
     {
-      "title": "🍀 May mắn ở góc bảng",
-      "body": "Bạn đã thử nhìn các ô sát mép chưa?"
+      "title": "🍀 Lucky letters at the edge",
+      "body": "Have you checked the letters along the border yet?"
     },
     {
-      "title": "🐱 Mèo con tò mò",
-      "body": "Dò từng hàng xem có từ nào quen mắt không."
+      "title": "🐱 Curiosity found a word",
+      "body": "Scan a few rows and see if anything looks familiar."
     },
     {
-      "title": "🏕️ Dạo chơi cùng chữ",
-      "body": "Mở Word Trail và theo dấu chữ cái đầu tiên."
+      "title": "🏕️ Take the scenic route",
+      "body": "Open Word Trail and see where the first letter takes you."
     },
     {
-      "title": "🎵 Nhịp điệu chữ cái",
-      "body": "Nối từng chữ và đọc thầm từ vừa tìm được."
+      "title": "🎵 Find your word rhythm",
+      "body": "Join the letters and quietly read the word you just found."
     },
     {
-      "title": "🍓 Dâu ngọt giờ nghỉ",
-      "body": "Thử tìm một từ ngắn trong lúc nghỉ nhé."
+      "title": "🍓 A berry sweet break",
+      "body": "Try spotting a short word while you take a breather."
     },
     {
-      "title": "🧭 La bàn chỉ hướng",
-      "body": "Đã dò theo hàng ngang rồi? Thử nhìn dọc xem."
+      "title": "🧭 Which way is the word?",
+      "body": "Already checked across? Give the columns a look."
     },
     {
-      "title": "🐧 Chim cánh cụt trượt băng",
-      "body": "Vuốt một đường thật mượt để chọn từ tiếp theo."
+      "title": "🐧 A penguin's smooth glide",
+      "body": "Swipe smoothly from the first letter to the last."
     },
     {
-      "title": "✨ Khoảnh khắc à ha",
-      "body": "Mở lại bảng xem bạn có nhận ra từ từng bỏ sót không."
+      "title": "✨ That little aha moment",
+      "body": "Revisit the grid and see if a word you missed jumps out."
     },
     {
-      "title": "🌴 Một phút thư giãn",
-      "body": "Tạm gác việc đang làm và ghép một từ cho vui."
+      "title": "🌴 A minute in the shade",
+      "body": "Set things aside for a moment and find a word for fun."
     },
     {
-      "title": "🐿️ Sóc nhỏ nhặt chữ",
-      "body": "Gom từng chữ cái để thấy chúng ghép thành gì."
+      "title": "🐿️ A squirrel's letter stash",
+      "body": "Gather the letters in order and see what they spell."
     },
     {
-      "title": "🍋 Chanh vàng tỉnh táo",
-      "body": "Thử nhìn bảng thêm lần nữa với đôi mắt mới."
+      "title": "🍋 A fresh squeeze of focus",
+      "body": "Give the grid another look with fresh eyes."
     },
     {
-      "title": "🎨 Vẽ bằng ngón tay",
-      "body": "Mỗi đường vuốt có thể hé lộ một từ."
+      "title": "🎨 Draw a word with your finger",
+      "body": "Every swipe could uncover a hidden word."
     },
     {
-      "title": "📚 Một chuyến đi qua chữ",
-      "body": "Bạn muốn tìm thêm từ nào trong Word Trail hôm nay?"
+      "title": "📚 A little trip through letters",
+      "body": "Which word will you discover in Word Trail today?"
     },
     {
-      "title": "🐼 Gấu trúc nghỉ trưa",
-      "body": "Thử ghép một từ trước khi quay lại công việc."
+      "title": "🐼 Panda's lunch break",
+      "body": "Find one word before you get back to your day."
     },
     {
-      "title": "🍿 Đến giờ giải lao",
-      "body": "Mở Word Trail chơi một màn trong lúc nghỉ nhé."
+      "title": "🍿 Popcorn and puzzles",
+      "body": "Open Word Trail for a quick round on your break."
     },
     {
-      "title": "🌊 Lướt một con sóng",
-      "body": "Nhìn bảng từ trái sang phải rồi thử đổi hướng."
+      "title": "🌊 Catch a wave of letters",
+      "body": "Scan from left to right, then try going the other way."
     },
     {
-      "title": "🦋 Bướm đậu trên ô chữ",
-      "body": "Bắt đầu từ ô vừa khiến bạn chú ý."
+      "title": "🦋 A butterfly on the grid",
+      "body": "Start with the letter that catches your eye."
     },
     {
-      "title": "🎯 Nhắm một từ thôi",
-      "body": "Chọn một từ trong danh sách và lần dấu từng chữ."
+      "title": "🎯 One word at a time",
+      "body": "Pick a word from the list and track it one letter at a time."
     },
     {
-      "title": "🥨 Tìm chữ giờ ăn xế",
-      "body": "Một câu đố nhỏ cho lúc bạn đang nhâm nhi."
+      "title": "🥨 A snack-sized puzzle",
+      "body": "Find a few words while you enjoy a bite."
     },
     {
-      "title": "🐬 Cá heo tìm bạn",
-      "body": "Tìm chữ cái đầu rồi xem chữ tiếp theo bơi ở đâu."
+      "title": "🐬 A dolphin looking for company",
+      "body": "Find the first letter and see where the next one is swimming."
     },
     {
-      "title": "🌷 Vườn chữ nở hoa",
-      "body": "Bạn muốn thử một ván nhẹ nhàng hôm nay không?"
+      "title": "🌷 The word garden is blooming",
+      "body": "Up for a relaxed round of Word Trail today?"
     },
     {
-      "title": "🛶 Chèo qua từng hàng",
-      "body": "Dò chậm một hàng để xem từ nào trôi ngang."
+      "title": "🛶 Paddle past the letters",
+      "body": "Take a slow look along one row and see what floats by."
     },
     {
-      "title": "🐶 Cún con đánh hơi",
-      "body": "Lần theo dấu chữ đầu để tìm trọn cả từ."
+      "title": "🐶 A puppy on the trail",
+      "body": "Follow the first letter all the way to the end of the word."
     },
     {
-      "title": "🍇 Một chùm chữ nhỏ",
-      "body": "Tìm từ ngắn nhất trên bảng trước nhé."
+      "title": "🍇 A little bunch of letters",
+      "body": "Try finding the shortest word in the list first."
     },
     {
-      "title": "🎒 Bỏ túi một màn",
-      "body": "Có chút thời gian chờ? Mở Word Trail chơi vài phút."
+      "title": "🎒 A puzzle to go",
+      "body": "Waiting for something? Fill a few minutes with Word Trail."
     },
     {
-      "title": "🦜 Vẹt nhỏ đọc từ",
-      "body": "Đọc tên từ bạn định tìm rồi lướt mắt qua bảng."
+      "title": "🦜 A parrot's favorite word",
+      "body": "Say the word you're looking for, then give the grid a scan."
     },
     {
-      "title": "🌤️ Trời đẹp để tìm chữ",
-      "body": "Một câu đố nhỏ đang chờ bạn mở."
+      "title": "🌤️ Looks like word weather",
+      "body": "A little word puzzle is ready whenever you are."
     },
     {
-      "title": "🌵 Xương rồng kiên nhẫn",
-      "body": "Thử đổi góc nhìn nếu bạn đang mắc ở một từ."
+      "title": "🌵 A patient little cactus",
+      "body": "Stuck on a word? Try scanning the grid from a different angle."
     },
     {
-      "title": "🧸 Gấu bông giữ chỗ",
-      "body": "Quay lại Word Trail khi bạn muốn tìm thêm vài từ."
+      "title": "🧸 Your teddy saved you a spot",
+      "body": "Come back whenever you're in the mood to find a few more words."
     },
     {
-      "title": "🪁 Diều giấy bay cao",
-      "body": "Thử dò từ hàng trên cùng xuống nhé."
+      "title": "🪁 Fly high, little kite",
+      "body": "Try scanning the grid from the top row down."
     },
     {
-      "title": "🍍 Đổi vị với Word Trail",
-      "body": "Mở một bảng chữ và xem từ nào nổi bật nhất."
+      "title": "🍍 A tropical twist",
+      "body": "Open a puzzle and see which word stands out first."
     },
     {
-      "title": "🦀 Cua nhỏ đi ngang",
-      "body": "Thử dò từng hàng từ mép bảng bên kia."
+      "title": "🦀 The crab goes sideways",
+      "body": "Try scanning each row from the other side of the grid."
     },
     {
-      "title": "🌼 Một bông hoa cho bạn",
-      "body": "Tự thưởng một phút chơi tìm chữ nhé."
+      "title": "🌼 A flower for your break",
+      "body": "Treat yourself to a minute of word hunting."
     },
     {
-      "title": "🐳 Cá voi nổi lên",
-      "body": "Có từ dài nào vừa lọt vào mắt bạn không?"
+      "title": "🐳 Something big just surfaced",
+      "body": "Did a long word catch your eye?"
     },
     {
-      "title": "☕ Chữ đi cùng cà phê",
-      "body": "Vừa nhấp một ngụm vừa tìm một từ."
+      "title": "☕ Words with your coffee",
+      "body": "Take a sip and see which word you can find."
     },
     {
-      "title": "🎁 Món quà trong bảng",
-      "body": "Từ tiếp theo có thể ở ngay cạnh chỗ bạn vừa nhìn."
+      "title": "🎁 A surprise in the grid",
+      "body": "The next word could be right beside the spot you last checked."
     },
     {
-      "title": "🐣 Gà con mổ chữ",
-      "body": "Chọn một ô và xem những chữ nào đứng cạnh nó."
+      "title": "🐣 A chick pecking at letters",
+      "body": "Pick a square and see what letters are next to it."
     },
     {
-      "title": "🍒 Hai quả anh đào",
-      "body": "Bạn có muốn thử tìm liền hai từ không?"
+      "title": "🍒 A pair of cherries",
+      "body": "Can you find two words in a row?"
     },
     {
-      "title": "🌅 Ngày mới, từ mới",
-      "body": "Khởi động đôi mắt bằng một bảng Word Trail."
+      "title": "🌅 New day, new word",
+      "body": "Warm up your eyes with a Word Trail puzzle."
     },
     {
-      "title": "🚲 Đạp xe qua bảng chữ",
-      "body": "Thử tìm một từ ở nửa bảng bạn ít để ý."
+      "title": "🚲 Pedal through the grid",
+      "body": "Try finding a word on the side you tend to skim."
     },
     {
-      "title": "🐠 Cá nhỏ nhiều màu",
-      "body": "Dò các ô gần mép xem có từ nào ẩn ở đó."
+      "title": "🐠 Colorful little fish",
+      "body": "Look near the edge and see if there's a word hiding there."
     },
     {
-      "title": "🍩 Giờ ngọt ngào",
-      "body": "Một ván tìm chữ hợp với lúc bạn đang nghỉ."
+      "title": "🍩 A sweet moment to spare",
+      "body": "Fit a quick word search into your next break."
     },
     {
-      "title": "🪴 Tưới vườn chữ",
-      "body": "Tìm thêm một từ rồi quyết định có chơi tiếp không."
+      "title": "🪴 Give your word garden a sip",
+      "body": "Find one more word and see if you feel like playing on."
     },
     {
-      "title": "🦦 Rái cá nhặt chữ",
-      "body": "Tìm chữ cái cuối của một từ xem có dễ hơn không."
+      "title": "🦦 An otter collecting letters",
+      "body": "Try spotting a word by looking for its last letter first."
     },
     {
-      "title": "🎲 Chọn đại một góc",
-      "body": "Bắt đầu ở góc bảng bạn hay bỏ qua nhất."
+      "title": "🎲 Pick a corner, any corner",
+      "body": "Start in the corner you usually forget to check."
     },
     {
-      "title": "🍊 Cam tươi giữa ngày",
-      "body": "Ghé Word Trail và tìm một từ đầu tiên nhé."
+      "title": "🍊 An orange slice of fun",
+      "body": "Drop into Word Trail and look for your first word."
     },
     {
-      "title": "🦔 Nhím nhỏ đi dạo",
-      "body": "Bạn đã nhìn kỹ những ô ở giữa bảng chưa?"
+      "title": "🦔 A hedgehog takes a stroll",
+      "body": "Have you looked closely at the middle of the grid?"
     },
     {
-      "title": "🌌 Sao trên bảng chữ",
-      "body": "Thử tìm từ dễ nhận ra nhất trong buổi tối này."
+      "title": "🌌 Stars over the letter grid",
+      "body": "Spot one familiar word as you wind down this evening."
     },
     {
-      "title": "🛸 Tín hiệu từ Word Trail",
-      "body": "Một bảng chữ đang chờ bạn ghé qua."
+      "title": "🛸 A signal from Word Trail",
+      "body": "There's a grid ready for you to explore."
     },
     {
-      "title": "🍰 Một lát giải lao",
-      "body": "Thử một ván nhỏ sau khi xong việc nhé."
+      "title": "🍰 A slice of downtime",
+      "body": "Try a little puzzle once you've wrapped up what you're doing."
     },
     {
-      "title": "🐹 Hamster chạy vòng",
-      "body": "Rà quanh viền bảng trước khi nhìn vào giữa."
+      "title": "🐹 A hamster goes around the edge",
+      "body": "Scan around the border before heading into the middle."
     },
     {
-      "title": "🔦 Rọi đèn tìm chữ",
-      "body": "Chọn một chữ dễ nhận ra trong từ bạn cần tìm."
+      "title": "🔦 Shine a light on a letter",
+      "body": "Pick a distinctive letter in the word you're trying to find."
     },
     {
-      "title": "🎧 Giờ nghỉ của riêng bạn",
-      "body": "Mở Word Trail và chơi theo nhịp của mình."
+      "title": "🎧 A break that's all yours",
+      "body": "Open Word Trail and play at your own pace."
     },
     {
-      "title": "🐙 Bạch tuộc nhiều tay",
-      "body": "Thử tìm một từ theo hướng bạn ít dùng."
+      "title": "🐙 An octopus tries every angle",
+      "body": "Look for a word in a direction you rarely try."
     },
     {
-      "title": "🥭 Xoài chín, chữ vui",
-      "body": "Bạn có vài phút để tìm từ tiếp theo không?"
+      "title": "🥭 A mango-sized moment",
+      "body": "Have a few minutes to find your next word?"
     },
     {
-      "title": "🌟 Một điểm sáng hôm nay",
-      "body": "Tìm một từ thật nhanh rồi xem bạn muốn chơi tiếp không."
+      "title": "🌟 A little bright spot today",
+      "body": "See how quickly you can spot one word, then play on if you feel like it."
     },
     {
-      "title": "🦩 Hồng hạc nhìn nghiêng",
-      "body": "Nhìn qua bảng theo hướng khác xem có bất ngờ gì."
+      "title": "🦩 A flamingo tilts its head",
+      "body": "Scan the grid from another direction and see what surprises you."
     },
     {
-      "title": "🍫 Giải lao vị sô cô la",
-      "body": "Một màn Word Trail cho lúc bạn muốn đổi không khí."
+      "title": "🍫 A chocolate break",
+      "body": "Try a round of Word Trail when you feel like a change of pace."
     },
     {
-      "title": "🛝 Trượt qua các ô",
-      "body": "Vuốt từ chữ đầu đến chữ cuối để chọn trọn từ."
+      "title": "🛝 Slide across the letters",
+      "body": "Swipe from the first letter to the last to select the whole word."
     },
     {
-      "title": "🐰 Thỏ con nhảy vào bảng",
-      "body": "Thử tìm một từ có chữ đầu xuất hiện ít lần."
+      "title": "🐰 A bunny hops into the grid",
+      "body": "Try finding a word whose first letter rarely appears."
     },
     {
-      "title": "🍑 Nhẹ nhàng như đào chín",
-      "body": "Chơi chậm một màn và để mắt tự bắt gặp từ quen."
+      "title": "🍑 Easy as a peach",
+      "body": "Take it slow and let a familiar word catch your eye."
     },
     {
-      "title": "🏝️ Hòn đảo giờ nghỉ",
-      "body": "Dừng chân vài phút ở Word Trail nhé."
+      "title": "🏝️ An island break",
+      "body": "Spend a few quiet minutes with Word Trail."
     },
     {
-      "title": "🐸 Ếch con bên hồ",
-      "body": "Nhảy mắt từ hàng này sang hàng khác để dò chữ."
+      "title": "🐸 A frog hops between rows",
+      "body": "Jump from row to row and see which letters stand out."
     },
     {
-      "title": "📖 Lật trang chữ mới",
-      "body": "Một màn khác có thể có từ bạn nhận ra ngay."
+      "title": "📖 Turn to a fresh page",
+      "body": "Try another puzzle and see if you recognize a word right away."
     },
     {
-      "title": "🎉 Một từ cũng đáng ăn mừng",
-      "body": "Bắt đầu bằng từ dễ nhất bạn nhìn thấy."
+      "title": "🎉 One word is worth celebrating",
+      "body": "Start with the easiest word you can see."
     },
     {
-      "title": "🦖 Khủng long tìm từ dài",
-      "body": "Bạn có tìm được từ dài nhất trong bảng không?"
+      "title": "🦖 A dinosaur hunts for long words",
+      "body": "Can you spot the longest word in the list?"
     },
     {
-      "title": "🥐 Bữa sáng có thêm chữ",
-      "body": "Vừa ăn sáng vừa đoán xem từ đầu tiên nằm ở đâu."
+      "title": "🥐 Breakfast with a side of letters",
+      "body": "Guess where your first word is hiding over breakfast."
     },
     {
-      "title": "🌦️ Một thoáng rảnh tay",
-      "body": "Thử một câu đố trong lúc chờ trời tạnh."
+      "title": "🌦️ A break between showers",
+      "body": "Try a quick puzzle while you wait for the rain to clear."
     },
     {
-      "title": "🦥 Lười con chơi chậm",
-      "body": "Dành thời gian ngắm bảng rồi mới vuốt nhé."
+      "title": "🦥 The sloth takes its time",
+      "body": "Give the grid a good look before you swipe."
     },
     {
-      "title": "🎺 Tò te, giờ tìm chữ",
-      "body": "Bạn có nhớ mình đang muốn tìm từ nào không?"
+      "title": "🎺 Toot toot, word time!",
+      "body": "Remember which word you were looking for?"
     },
     {
-      "title": "🍍 Chữ vui cho giờ nghỉ",
-      "body": "Chọn một từ bất kỳ trong danh sách để bắt đầu."
+      "title": "🍍 A bright little word break",
+      "body": "Pick any word from the list and start there."
     },
     {
-      "title": "🐦 Chim nhỏ đưa tin",
-      "body": "Ghé Word Trail để tìm một từ trong lúc nghỉ nhé."
+      "title": "🐦 A little bird dropped by",
+      "body": "Stop by Word Trail and find a word during your break."
     },
     {
-      "title": "🧋 Một ngụm, một từ",
-      "body": "Thử ghép một từ giữa hai ngụm trà sữa."
+      "title": "🧋 One sip, one word",
+      "body": "Try finding a word between sips of bubble tea."
     },
     {
-      "title": "🌠 Bắt lấy từ cuối ngày",
-      "body": "Tìm thêm một từ trước khi khép lại hôm nay."
+      "title": "🌠 Catch one last word",
+      "body": "See if you can find another word before you call it a day."
     },
     {
-      "title": "🏁 Hẹn gặp ở bảng chữ",
-      "body": "Bạn có muốn chọn thêm một màn Word Trail không?"
+      "title": "🏁 See you at the grid",
+      "body": "Fancy another round of Word Trail?"
     }
   ]
 }

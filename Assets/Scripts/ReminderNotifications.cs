@@ -17,6 +17,7 @@ namespace WordPuzzle
         const int PlanningDays = 31; // Keep room for the test request within the iOS limit.
 #endif
         const int FirstNotificationId = 90000;
+        const int CatalogVersion = 1;
 
         [Serializable]
         sealed class VisitDay
@@ -31,6 +32,7 @@ namespace WordPuzzle
             public List<VisitDay> visits = new List<VisitDay>();
             public List<long> pending = new List<long>();
             public int nextMessage;
+            public int catalogVersion;
         }
 
         [Serializable]
@@ -77,7 +79,7 @@ namespace WordPuzzle
             var args = NotificationCenterArgs.Default;
             args.AndroidChannelId = "word_trail_reminders";
             args.AndroidChannelName = "Word Trail";
-            args.AndroidChannelDescription = "Lời nhắc chơi Word Trail";
+            args.AndroidChannelDescription = "Word Trail puzzle reminders";
             NotificationCenter.Initialize(args);
 
             if (!PlayerPrefs.HasKey(PermissionAskedKey))
@@ -147,6 +149,7 @@ namespace WordPuzzle
             state.nextMessage = (state.nextMessage + elapsed) % messages.Length;
             state.pending.RemoveRange(0, elapsed);
 
+            bool catalogChanged = state.catalogVersion != CatalogVersion;
             var plan = new List<long>(PlanningDays * 2);
             if (CanPostNotifications())
             {
@@ -163,13 +166,13 @@ namespace WordPuzzle
             // A slot's position also determines its message in the rotation.
             for (int i = 0; i < state.pending.Count; i++)
             {
-                if (i >= plan.Count || state.pending[i] != plan[i])
+                if (catalogChanged || i >= plan.Count || state.pending[i] != plan[i])
                     NotificationCenter.CancelScheduledNotification(NotificationId(state.pending[i]));
             }
 
             for (int i = 0; i < plan.Count; i++)
             {
-                if (i < state.pending.Count && state.pending[i] == plan[i])
+                if (!catalogChanged && i < state.pending.Count && state.pending[i] == plan[i])
                     continue;
 
                 var message = messages[(state.nextMessage + i) % messages.Length];
@@ -179,6 +182,7 @@ namespace WordPuzzle
             }
 
             state.pending = plan;
+            state.catalogVersion = CatalogVersion;
             Save();
         }
 
